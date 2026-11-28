@@ -363,18 +363,17 @@ polynomial weight by the determinant power
 \(e_0(v)=0\). In particular the \(X_0\) weight is
 the one-row weight of the short columns.
 
-At restriction to \(Y_m\) let \(c(d')=h_2-(t+1)/2\) for
-\(d'\ge k\) congruent to \(k\) modulo \(t+1\), and zero
-otherwise. A column of height \(d'\) keeps its height
-in \(c(d')\) cases and loses its last box in the other
-cases. The resulting number of columns of height \(d'\)
-is \(c(d')+a_{v,d'+1}-c(d'+1)\) for \(1\le d'<n_m\).
-The determinant exponent
-remains \(e_m(v)\), and the restriction uses the
-factor \(\prod_v v(\overline{\pi_N})^{-q_v}\), where
-\(q_v=e_m(v)+\sum_{1\le d'<n_m}(a_{v,d'}-c(d'))\).
-The columns of full height on \(X_m\) have multiplicity zero.
-These weights specify the final Weyl lattice, with the
-same determinant exponent used at each finite embedding.
+For the restriction to \(Y_m\), set \(c(d')=h_2-(t+1)/2\)
+when \(d'\ge k\) and \(d'\equiv k\pmod{t+1}\), and \(c(d')=0\)
+otherwise. At each source height \(1\le d'<n_m\), retain \(c(d')\)
+columns and shorten the rest by one box. The multiplicity at height
+\(d'\) is \(c(d')+a_{v,d'+1}-c(d'+1)\) for \(1\le d'<\dim Y_m=n_m-1\).
+The source has no columns of height \(n_m-1\), so the full-height
+multiplicity on \(Y_m\) is zero. The determinant exponent remains
+\(e_m(v)\), and the restriction uses the factor
+\(\prod_v v(\overline{\pi_N})^{-q_v}\), where
+\(q_v=e_m(v)+\sum_{1\le d'<n_m}(a_{v,d'}-c(d'))\)
+is computed from the source columns. These weights specify the
+final Weyl lattice at each finite embedding.
 
 

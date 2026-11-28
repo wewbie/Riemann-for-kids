@@ -23,10 +23,10 @@ rings is surjective, also at places above two, since
 Use the disintegration of Section~\ref{sec:open-cell-coordinates},
 with \(\theta_n=\lambda\) normalized by \(\lambda(H_0\cap K)=1\);
 \(K\) is the integral stabilizer at \(S_f\).
-Write \(\Theta_l=\theta_{\ge l}\) and \(\Theta=\Theta_0\).
-For \(a<\varrho\) a congruence ball of scalar depth \(u=\bar u\)
-has \(\eta_a\)-mass \(m_a(u)=\operatorname{md}(u)^{d_a+1/2}\);
-the extra half comes from the skew coordinate.
+Write \(\Theta_l=\theta_{\ge l}\), \(\Theta=\Theta_0\), and
+\(m_a(u)=\operatorname{md}(u)^{d_a+1/2}\) for \(a<\varrho\).
+For \(u=\bar u\), the congruence ball of depth \(u\) has
+\(\eta_a\)-mass \(m_a(u)\), with exponent \(1/2\) from the skew coordinate.
 Then \(m_g=\prod_{a<\varrho}m_a(g)\) is the mass of
 \(\mathsf U\cap K(g)\).
 
@@ -162,7 +162,8 @@ We use the following three estimates. For the first take
 For the second assume that at every contributing pair in
 the unweighted majorant some ideal \(\mathfrak a_a\) with
 \(a\ge j\) has volume at most \(v^2\), \(v<1\).
-For the third assume \(k\ge t+10^8n^4\).
+For the third assume \(k\ge t+10^8n^4\) and, if \(j>0\),
+\(g^{-1}\in\alpha^{-1}R\).
 \begin{align}
  \gamma_j\int F(x)\,dM(x)&\le
    e R_Z L_\alpha^{1500000n^3+1}L_{\alpha'}^{50000n^2}
@@ -283,19 +284,39 @@ translation, so integrating the positive weights costs
 \(\prod_{a<l}m_a(g)L_{\alpha'}^{4600n}\). The surviving square
 is restricted to \(\eta_{<l}\)-cosets meeting the shell.
 Use \(\rho_l=\eta_l*\rho_{l+1}\) to compare successive squares.
-Conjugation by the next stabilizer pairs the Heisenberg
-vector with its orbit point. Plancherel in orthonormal
-coordinates with scale \(g\) therefore removes the frequency
-\(g^{-1}\). For a general frequency \(\xi\), scale \(u\),
+For \(l\ge j\) the head twist commutes with \(n_l(v,\beta)\).
+Splitting off \(\theta_{l+1}\) gives
+\[
+ k_{l+1}(y,n_l(v,\beta)y')
+ =\int\psi\bigl(-g^{-1}h(v,\sigma^{-1}e_{l+1})\bigr)
+        k_{l+2}(\sigma y,\sigma y')\,d\theta_{l+1}(\sigma).
+\]
+Here \(e_\varrho=z\). The amplitude descends to the orbit of
+\(e_{l+1}\), since the later stabilizers fix it. Center the
+\(\eta_l\)-integral at a contributing position. The relative
+difference above bounds the centered column, divided by \(g\),
+by size fourteen.
+For a general frequency \(\xi\), scale \(u\),
 orbit size \(i+6\) and relative column size \(j'\), the
-bound costs \(m_l(u)L_{\alpha'}^{100n(i+j'+31)}I(\xi u)^\iota\).
-Indeed the complementary fiber costs after Cauchy--Schwarz
-are \(L_{\alpha'}^{99n(j'+6)}\) and
-\(L_{\alpha'}^{99n(i+12)}\), with skew cost
-\(L_{\alpha'}^{j'+2}\). Here \(i=1\) and \(j'\le14\),
-so each step costs \(m_l(g)L_{\alpha'}^{4600n}\).
-The last stabilizer contributes at most one. Summing over
-at most \(n\) indices gives
+Plancherel bound costs
+\(m_l(u)L_{\alpha'}^{100n(i+j'+31)}I(\xi u)^\iota\).
+The fiber bounds after Cauchy--Schwarz are
+\(L_{\alpha'}^{99n(j'+6)}\) and \(L_{\alpha'}^{99n(i+12)}\),
+and the skew bound is \(L_{\alpha'}^{j'+2}\). With \(u=g\),
+\(\xi=g^{-1}\), \(i=1\), and \(j'\le14\), the cost is
+\(m_l(g)L_{\alpha'}^{4600n}\). Simultaneous translation by
+\(\sigma\) preserves the condition that the
+\(\mathsf U_{<l+1}\)-coset meets the shell. Since \(\sigma\)
+normalizes \(\mathsf U_{<l+1}\) and preserves its Haar measure, this
+leaves the quotient integral in the second variable unchanged
+and adds \(\theta_{l+1}\) to the first.
+If \(h_1y,h_2y\in\mathsf U K\) with \(h_1,h_2\in H_0\),
+then \(h_2h_1^{-1}\in H_0\cap\mathsf U K\mathsf U\).
+Project to the orthogonal quotient by the isotropic frame.
+There \(\mathsf U\) acts trivially and the induced lattice defines
+\(H_0\cap K\), so \(H_0\cap\mathsf U K\mathsf U=H_0\cap K\).
+The contributing \(h\)'s therefore lie in a coset of mass one.
+Summing over at most \(n\) indices gives
 \[
  \int Z_j(k;x)\,dM(x)
  \le L_{\alpha'}^{50000n^2}m_g
@@ -327,32 +348,28 @@ The close-pair conditions and the two heads give
           (\alpha^{10n+1}D_0\bar D_0)^{99n} B_x
                               \in M_r(R).                 \tag{*}
 \]
-Here and in this shell calculation the entries of
-\(g^{-1}\) have size one when \(j>0\). To check \((*)\),
-choose unipotent translates of both members of the
-pair in the box and in the same congruence coset,
-using a common nonzero coordinate of \(W_Z\).
-For each dual column before \(j\), use the column of
-the translate bounded by the head minor calculation.
-For the later columns, choose a close-pair vector with
-the earlier dual entries zero and the current entry
-\(d_a\). Divide this vector by \(d_a\).
-In the depth \(\alpha^{10n+1}D_0\bar D_0\), all these
-vectors and their images under the difference of the
-two unipotents divided by \(g\) have size at most six.
-Indeed the first rows use the head estimates and
-multiplication by \(g^{-1}\), while for the last rows
-the difference on the vector is the sum of its
-close-pair difference and the difference of the two
-box matrices divided by \(g\). The middle and dual
-blocks of the unipotent difference vanish on the
-nondual columns. Subtracting earlier rows in the
-triangular dual vectors, then using the unitary adjoint
-to recover the other nondual columns, bounds the
-relative unipotent difference by size
-\(6+4+(2\cdot6+8)\varrho\). Multiplying by the box
-matrices and adding their relative difference still
-gives size at most \(99n\). This is \((*)\).
+For \((*)\), a common nonzero coordinate of \(W_Z\) gives integral
+\(A=uy,\ B=vyx\) with \(A\equiv B\pmod g\). Put \(u_{21}=vu^{-1}\).
+For \(a<j\), take \(w_a=u e_a^*\). The head estimates for
+\(u e_a^*,v e_a^*\) and the depth of \(g^{-1}\) bound \(w_a\),
+\(u_{21}w_a\), and \((u_{21}-1)w_a/g\) at depth \(\alpha^{10n+1}\).
+For a later dual column take \(w_a=u z_a/d_a\), with \(a\)-th
+dual coordinate \(d_a\) in \(z_a\) and earlier ones zero.
+Before division the columns are \(Az'_a,Bz''_a\), with
+\(z'_a=y^{-1}z_a\equiv (yx)^{-1}z_a=z''_a\pmod g\).
+Both columns are integral, the first contains the entry \(d_a\),
+and their difference lies in \(gR^r\). Thus \(w_a,u_{21}w_a\),
+and their difference divided by \(g\), have size at most six
+in depth \(\alpha^{10n+1}D_0\bar D_0\).
+On nondual columns, the middle and dual block rows of
+\(u_{21}-1\) and \(u_{21}^{-1}-1\) vanish. Back substitution on the
+two triangular frames recovers those rows. The adjoint gives
+the remaining nondual columns, and one more substitution gives
+the first block row on the dual columns. Thus \((u_{21}^{-1}-1)/g\)
+has size at most
+\(6+4+(2\cdot6+8)\varrho\). Now
+\(B_x=A^{-1}\bigl((u_{21}^{-1}-1)B/g+(B-A)/g\bigr)\)
+has size at most \(99n\), as required.
 
 Take \(v^{400n^2}=\operatorname{md}(c)
 L_\alpha^{(10n+1)99n}\). If \(v<1\), equation \((*)\)
@@ -408,13 +425,12 @@ Indeed \(\Delta=w_q^{-1}w_p\) scales the simple-root
 entry at that step by \(p_a/q_a\), and the difference
 of the two phase coefficients on this root is
 \(-\xi p_a\). The earlier head factors fix the root
-group of the step. In the Heisenberg integral use the
-scale \(p_a^{-1}\), so the measured frequency is
-\(-\xi\). The column estimate yields the same fiber
-bound, and the factor \(m_a(p_a^{-1})\) is the factor
-for this step in \(\mathcal D_j\). Thus this is an
-estimate on the actual unweighted integral after the
-last head entries differ. In the two Fourier
+group of the step. Rescaling the Heisenberg vector by \(p_a^{-1}\)
+contributes \(\bar p_a^{-1}\) in the phase, whose frequency has
+additive modulus \(\operatorname{md}(\xi p_a/\bar p_a)=\operatorname{md}(\xi)\).
+The column estimate gives the same fiber bound for the unweighted
+integral, with the factor \(m_a(p_a^{-1})\) in \(\mathcal D_j\).
+In both Fourier
 calculations, when \(e=\min(1,\sqrt{I(\eta)})<1\)
 one has \(F^2\le e^{2s_0}\mathcal D_j\) since
 \(s_0\le\iota\).
@@ -545,15 +561,15 @@ residue vector in the prescribed action. At \(\bar w\)
 this is the inverse adjoint action. At the other places
 take all of \(K\), and call the resulting product \(Z\).
 It contains the projection of every residue element in
-\(\Omega_\Sigma\). At a marked pair the reduction is
-\(\mathrm{GL}_r(\F_{g_0})\). Thus
-\(M(Z)/M(K)=(g_0^r-1)^{-1}\) on that factor, by transitivity
-on nonzero vectors. Also \(v_0\le 2/g_0\le b^{-9}\) there,
+\(\Omega_\Sigma\). At a marked pair above \(g_i\), the reduction
+\(\mathrm{GL}_r(\F_{g_i})\) acts transitively on nonzero vectors,
+so \(M(Z)/M(K)=(g_i^r-1)^{-1}\) on that factor.
+Also \(v_0\le 2/g_i\le b^{-9}\) there,
 and \eqref{eq:finite-cell-haar} gives \(M(K)\ge2^{-n}\).
 Using \(t=k-10^{10}n^4\), the two contributions in
 \eqref{eq:finite-cell-conjugacy}, divided by \(M(K)\),
 are each at most \(\tfrac12 b^{-6k}\), by
-\(g_0\ge b^{10}\), \(r>k\), and the standing lower
+\(g_i\ge b^{10}\), \(r>k\), and the standing lower
 bound for \(k/n^9\).
 The lower bound \(\mathcal K(K)\ge M(K)^2M(K_1)\) follows
 from the integral on \(K_1\). The inequality on the
@@ -921,7 +937,7 @@ times this term, by the ideal sum at exponent
  \log\frac{M_{j+1}}{M_j}
   = f\log\left(
         \frac{\operatorname{rd}_E^{j+1/2} j!}{(2\pi)^{j+1}}
-           \right)+\delta_j,qquad
+           \right)+\delta_j,\qquad
                          |\delta_j|\le2^{1-\varrho}.
 \]
 All bounds here hold on the chosen scales,
@@ -957,7 +973,7 @@ For a finite set of rational packets, apply
 \eqref{eq:finite-cell-packet} at each value of
 \(t\), using one small \(L\) that works for all
 the selected packets. Apply \eqref{eq:iterated-poisson}
-with \(i=\varrho\) to the product of the top forms,
+to the product of the top forms with \(i=i_{\max}=\varrho\),
 using \eqref{eq:finite-cell-frequency} for the
 finite majorant. The finite bottom is
 \((1+b^{-6})b^{-6k|\Sigma|}\) by

@@ -492,15 +492,16 @@ both in \(A\setminus V_0\), with \(e\ge1\) odd or
 \end{equation}
 
 For the proof, write \(A_v=a\mathbf{1}_{v\in A}\),
-\(A_v^\circ=A_v\mathbf{1}_{v\notin V_0}\), and \(R_v,L_v\)
-for the number of columns and their total number of boxes
-at heights \(2\le h<n_{j+1}\), with the full-height determinant
-columns omitted. Their bounds from the displayed
-weights are \(R_v\le w(v)+x^{60}\) and
-\(kw(v)\le L_v\le kw(v)+x^{60}\). Only the columns of
-height \(k\) contribute to the \(kw(v)\) term, and the
-difference due to the rounded weight and all the higher
-columns is at most \(x^{60}\). The first term of \(J_j\)
+\(A_v^\circ=A_v\mathbf{1}_{v\notin V_0}\), and let
+\[
+ R_v=\sum_{2\le h<n_{j+1}}a_{v,h},\qquad
+ L_v=\sum_{2\le h<n_{j+1}}h\,a_{v,h}.
+\]
+Both sums include the height-\(n_j\) columns of the Schur jet.
+The weights give \(R_v\le w(v)+x^{60}\) and
+\(kw(v)\le L_v\le kw(v)+x^{60}\). The height-\(k\) columns
+supply \(kw(v)\), and rounding and the higher columns contribute
+at most \(x^{60}\) in total. The first term of \(J_j\)
 is exactly \(\omega_p\sum_{e\ {\rm live},\,v}(A_v+L_v)/p^e\).
 Here \(e\) is positive, odd if \(p\) is inert. The factor follows
 by summing the corresponding geometric series. The pairing in \(C\)

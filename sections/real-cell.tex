@@ -1292,10 +1292,11 @@ then gives \(\int f\,d\theta_{<n+1}=\lambda\int f\,d\dot y\)
 for nonnegative left \(\mathsf U\)-invariant \(f\).
 
 For the cut \(V\) use the averages \(K_l^d\) of
-Section~\ref{sec:open-cell-coordinates}, also allowing a second
-bounded Bessel function \(V'\) of the same character. These
-averages are invariant under common left multiplication by
-\(Q_l\cap G_i\) when \(i\le l\) and \(d\) centralizes \(G_i\),
+Section~\ref{sec:open-cell-coordinates}. At level \(j\) we may also use
+a bounded Bessel function \(V'\) of the same character if \(Q_jy\)
+meets the norm box whenever \(V'(y)\ne0\). At \(j=0\) this holds
+since \(Q_0=G\). The averages are invariant under common left
+multiplication by \(Q_l\cap G_i\) when \(i\le l\) and \(d\) centralizes \(G_i\),
 and transform on the lower unipotent by the difference of the
 two Bessel characters, by absorption in the upper averages.
 Their absolute convergence follows from the quadric-mass bound
@@ -1316,8 +1317,9 @@ The proof of absolute convergence and of the oscillatory
 estimates uses a close-pair weight on each floor.
 
 \paragraph{Weights and one-floor estimates.}
-Fix \(L\ge R_c\) and use disks of radius \(L^i\) for size \(i\)
-and \(\Lambda=L^2\). For a pair \(g,gx\), let \(U_a(g,x)\)
+Take \(L\ge R_c\) bounding the inverse absolute values of the
+initial products of both heads. Use disks of radius \(L^i\) for
+size \(i\) and put \(\Lambda=L^2\). For a pair \(g,gx\), let \(U_a(g,x)\)
 be the \(e_a^*\)-coordinate range of vectors \(z'\) with
 earlier \(e_i^*\)-coordinates zero such that
 \[
@@ -1627,9 +1629,7 @@ over \(a<j\) on the twisted side, proving the second
 inequality.
 
 \paragraph{Integration in the position.}
-We give the integrated bound needed for the tails in
-\(x\), since a bounded box estimate alone gives a
-nonintegrable loss in the positive middle dimension.
+In the position integrals the twist acts only on head pairs below \(j\).
 For an unaveraged kernel put
 \[
  \mathfrak N(K)=\iint |K(g,y)|^2
@@ -1681,7 +1681,12 @@ Its factors have sizes at most \(4\) and \(8\) after the
 first multiplication, so the whole matrix has size at
 most \(4+8+1\le14\). Here \((g_0x')^{-1}\) uses the
 adjoint identity. This supplies the centered column
-bound in \eqref{eq:real-Heis-Plancherel}. The twist \(d\)
+bound in \eqref{eq:real-Heis-Plancherel}. To undo the centering in
+the next upper average, write \(t=n_t r\) with \(n_t\in N_a\),
+\(r\in G_{a+1}\). The conjugates of \(n_t,n_0,q\) lie in
+\(N_{<a+1}\) and disappear in the absolute square. Right
+translation by \(r\) preserves the orbit measure of
+\(\theta_{a+1}\) and restores the arguments \(g,y\). The twist \(d\)
 commutes with \(N_a\), since \(a\ge j\). The character
 difference for a shift of the second argument is thus
 \(\sigma_{\mathsf U}\), and the cost at \(\xi=u=1\) and
@@ -1738,11 +1743,11 @@ nonzero averages on that shell require one of the close
 pair ranges at or above \(j\) to have area at most
 \(\pi/T_i^2\). Indeed otherwise choose an opposite
 coordinate \(c\) of modulus at least \(1/T_i\) in each
-such range, rescale its close pair by \(c^{-1}\), and
-move the two actual arguments into the norm box.
-The resulting vectors give normalized opposite columns
-of size at most \(6\) in base \(T_i\) and bound their
-difference under the relative unipotent in that size.
+such range. For the boxed arguments \(A=uy,\ B=vyx\), the
+normalized vectors are \(A(y^{-1}z')/c\) and \(B((yx)^{-1}z')/c\).
+Since the vectors in parentheses have norm at most \(1/2\) and
+\(|c|^{-1}\le T_i\), the columns and their differences have size
+at most \(6\) in base \(T_i\).
 For the earlier columns the same assertion follows from
 the head minors, since \(T_i\ge L^{11n}\).
 Back substitution in triangular order bounds the

@@ -80,18 +80,34 @@ block matrix. Let \(A=A_{\mathsf S}+A_{\mathsf T}\), where
 \[
  \mathcal E(A_T,\Omega)=\nu^{-2}\sum_{s\in\Omega}\|A_T(s)\|_{\rm HS}^2.
 \]
-Let \(Q\colon C\to V\) be the Poincaré map at \(K(g)\), with right
-translation \(\rho\). In the row lattice basis conjugate by the
-finite frame \(x_f\) and then by the image of
-\(\eta^{-1}\), \(\eta=u_0^{-1}1_k\in H_0(\A_f)\). The column
-coordinates are the values after central right translation by
-\(u_0 1_k\), in the orthonormal Bessel coordinates. This permutes
-the classes and commutes with residue scalar translations at \(N\).
-The resulting change of frame is integral with identity reduction
-at the marked places, hence identifies both kernels of reduction
-and quotient actions. The real sign frame uses the specified Haar
-measure. Thus a summand has support \(h_c^{-1}\eta g_f^{\rm latt}
-\in K(g)\), with \(g_f^{\rm latt}\) in the transported frame.
+Let \(B_f\) be the finite lattice basis matrix on \(Y_0\) with
+the string scale \(u_0\) set to \(1\), and extend \(\eta=u_0^{-1}1_k\in H_0(\A_f)\)
+by the identity on the odd string to \(\widehat\eta\).
+The map \(u_0\widehat\eta\) fixes \(X_0\), scales the string by \(u_0\),
+and sends the exceptional basis vector to
+\(\overline{\pi_N}^{-1}e+N^{-1}u_0z\). Thus the basis of
+Section~\ref{sec:hermitian-spaces} is \(u_0\widehat\eta B_f\),
+and the orthonormal frame there is \(x_f=u_0\widehat\eta B_f k_f\)
+with \(k_f\) integral invertible and reducing to \(1\) at the
+marked places. Put \(\eta_B=B_f^{-1}\widehat\eta B_f\).
+The change from standard finite to lattice coordinates is
+\[
+ \Phi_f(g_f)=\eta_B^{-1}B_f^{-1}x_f g_f x_f^{-1}B_f\eta_B
+            =k_f g_f k_f^{-1}.
+\]
+It identifies the stabilizers, reduction kernels, and quotient
+actions. Since \(\eta\) is central in \(H_0(\A_f)\), \(\Phi_f\)
+agrees there with the embedding in the basis \(B_f\).
+For the columns, take values in the orthonormal Bessel coordinates
+after right translation by \(u_0 1_k\). This permutes the classes
+and commutes with residue scalar translations at \(N\).
+
+Let \(Q\colon C\to V\) periodize \(\beta_c W_a\) in the rescaled
+real frame with the specified Haar measure. The finite support
+condition is \(h_c^{-1}\eta_B\Phi_f(g_f)\in K(g)\), with \(h_c\)
+written in the basis \(B_f\). Rational left translation by
+\(\gamma\) replaces \(\eta_B\Phi_f(g_f)\) by
+\((B_f^{-1}\gamma B_f)\eta_B\Phi_f(g_f)\).
 
 At a point meeting the support choose one rational translate.
 Every other term for that class differs by a point of relative
@@ -104,16 +120,52 @@ idempotent thus reproduces the series by Fubini, and the cusp
 and decay argument of Section~\ref{sec:seesaw-projections}
 places it in \(V\).
 
-Its matrix coefficients are
+Let \(u_{c,a}\) be the column basis vectors. With the Hermitian
+product linear in the second argument, the unfolding gives
 \begin{equation}\label{eq:unfold}
- Q^*\rho(s)Q=\vol(K(g))A(s).
+ \langle \rho(s)Q u_{c',a'},Q u_{c,a}\rangle
+     =\vol(K(g))A(c,s,c')_{a,a'} .
 \end{equation}
-Unfold the two periodizations using the class cutoffs.
-The surviving relative rational element has finite support
-exactly when \(h_c^{-1}\gamma h_{c'}\) reduces to \(s\); the
-intersection is then one coset of \(K(g)\), giving its precise
-volume. The remaining integrals are the entries of \(A(s)\).
+Thus \(Q^*\rho(s)Q\) has column matrix \(\vol(K(g))\overline{A(s)}\).
+For a lift \(k\) of \(s\) in standard coordinates, write
+\(y_f^0=\eta_B\Phi_f(g_f)\) and \(\gamma_f^{\rm latt}=B_f^{-1}\gamma B_f\).
+Unfolding the two periodizations with the class cutoffs leaves
+\(y_f^0\in h_cK(g)\) and
+\((\gamma_f^{\rm latt})^{-1}y_f^0\Phi_f(k)\in h_{c'}K(g)\)
+for the right translation \(\rho(s)\). As \(\Phi_f(k)\) normalizes
+\(K(g)\) and has residue \(s\), the intersection is the first
+coset exactly when
+\(h_c^{-1}\gamma_f^{\rm latt}h_{c'}\in\Phi_f(k)K(g)\).
+Its volume is then \(\vol(K(g))\), and the remaining integrals
+give the entries of \(A(s)\).
 Corollary~\ref{cor:real-absolute-tail} supplies absolute convergence.
+
+\paragraph{Agreement at the marked places.}
+Let \(\chi_f\) be the finite unipotent character paired with the real
+Bessel character. By the product formula their values on rational
+unipotents are inverse. For \(u,u'\in\mathsf U(\A_f)\cap K_f\)
+with residues \(\bar u,\bar u'\), we have
+\[
+ A_T(c,\bar u s\bar u'^{-1},c')
+   =\chi_f(u)^{-1}\chi_f(u')A_T(c,s,c').
+\]
+Choose rational unipotents \(\xi,\xi'\) with
+\(h_c^{-1}\xi_f h_c\in uK(g)\) and
+\(h_{c'}^{-1}\xi'_f h_{c'}\in u'K(g)\).
+Such choices follow from rational density in the finite adelic
+Lie algebra via the polynomial exponential and logarithm.
+Since \(H_0\)-conjugation preserves the simple-root sum and
+\(\chi_f\) is trivial on \(\mathsf U(\A_f)\cap K(g)\),
+\(\chi_f(\xi_f)=\chi_f(u)\) and \(\chi_f(\xi'_f)=\chi_f(u')\).
+Reindex by \(\xi\gamma\xi'^{-1}\) and change \(y\) to \(\xi_\infty y\)
+to obtain the displayed character factor. Each rational translate
+normalizes its class-unipotent lattice, since its finite position
+in class coordinates lies in \(K_f\) and \(K(g)\) is normal there.
+The transformed cutoffs still sum to one on the same two-sided
+orbits, allowing their replacement by Corollary~\ref{cor:real-absolute-tail}.
+The cut kernels obey the same formula, since the truncation is
+left unipotent invariant. Hence a nonzero amplitude requires
+\(\chi_f(u)=\chi_f(u')\) whenever \(\bar u s=s\bar u'\).
 
 Denote the image of the integral points of \(\mathsf S\) by
 \(\overline{\mathsf S}\subset\GG\), and let \(\Omega_i\) be the
@@ -283,9 +335,12 @@ since the two-sided class-lattice action preserves the kernel and
 both products of cutoffs sum to one on its orbits.
 
 Let \(x\) be a self-adjoint central idempotent in \(\C[\GG_j]\) and
-set \(F_x=x*(A_{\mathsf T}/\nu)\), using left convolution. The
-preceding change of variable, and invariance of \(x\) under conjugation
-by the \(j\)-th component, give
+set \(F_x=x*(A_{\mathsf T}/\nu)\), using left convolution.
+By \(x(s^{-1})=\overline{x(s)}\) and \eqref{eq:unfold},
+\(F_x(1)\) is the entrywise conjugate of the \(\mathsf T\)
+contribution \(\sum_s x(s)\overline{A_{\mathsf T}(s)}/\nu\)
+to \(P^*\rho(x)P\). The preceding change of variable and
+invariance of \(x\) under conjugation by the \(j\)-th component give
 \(\|F_x(s)\|_{\rm HS}=\|F_x(1)\|_{\rm HS}\) for
 \(s\in\overline{\mathsf S}\). On the space of matrix-valued functions
 on \(\Omega_{1-j}\), convolution by \(x\) is an orthogonal

@@ -343,19 +343,21 @@ Transport the short rows by
 \(D_i^\flat\mapsto D_i^\flat\delta_\flat^{\mathsf t}\).
 These rows are integral in the chart because the original
 rows belong to the lattice represented by \(c_i^\flat\).
-Stacking the transformed upper rows with the transformed
-variable rows gives the factor
+The stacked matrix is square of size \(2m+n''=p_j+\dim L^+\).
+In the prescribed column order the transports at \(v\) are left multiplication
+by \(\operatorname{diag}(I_{2m},\delta_{h,v}^{-\mathsf t})\) and right
+multiplication by \(\operatorname{diag}(I_{p_j},\delta_{L,v}^{\mathsf t})\).
+The \(s_v\) determinants contribute
 \[
-       \prod_v\det(\delta_h^{-1}\delta_L)_v^{s_v}.
+ \prod_v
+  \bigl[\det(\delta_{h,v}^{-1})\det(\delta_{L,v})\bigr]^{s_v}.
 \]
-The finite change of arguments in the Weil kernel gives
-the opposite exponent, since \(b_\eta''\) has weight
-\(-s_v\). Expanding in the first columns, the remaining
-change of coordinates is the Schur action at
-\(\delta_h^{-1}\). After conjugation this is precisely the
-transport in the Weyl gauge. Thus each coordinate of the
-line value in that gauge is a sum of the three scaled
-integral kernels just considered. This proves
+Since \(b_\eta''\) has weight \(-s_v\), the finite change of arguments
+contributes the reciprocal factor. Expansion in the first columns
+leaves the Schur action at \(\delta_h^{-1}\), whose conjugate is the
+transport in the Weyl gauge. Each coordinate is a sum of products of
+the three scaled integral kernels with the stabilizer denominators
+cleared. Thus
 \begin{equation}\label{eq:comparison-line-integrality}
  \big\|\overline{\beta Y_{\eta,i}(h)}\big\|_{\phi,h}\le1
                 \quad(\ell\nmid \operatorname{N}Q),
@@ -499,6 +501,11 @@ is independent of \(\eta\).
 
 \begin{proof}
 Put \(\alpha=b_\eta''\upsilon_1^m=\chi_\eta^{\rm glob} b_{\rm car}\).
+Its exact tame support \(S_g\cup Q\) is nonempty.
+At \(S_g\), the characters \(\omega_w^j\) have order
+\(M_\omega/\gcd(M_\omega,j)>1\), and at \(Q\) the tame character
+is that of \(\eta\). Both \(\mu^\flat\) and \(\upsilon_1\) are
+unramified at finite places.
 For the first exchange the small space is \(C^\pm\)
 of rank \(3m\), the large signed space is \(C\oplus U'\)
 of rank \(3m+n''\), and the definite receiver has rank
@@ -519,7 +526,7 @@ The character in this product is
 with \(\nu_{j,0}\) the first character of the table in
 Section~\ref{sec:rank-one-height}.
 
-We record the other two exchanges specifying \(\mathcal F\).
+The two exchanges for \(\mathcal F\) have the same exact tame support.
 At equal definite rank \(m\), use the exchange with small
 rank zero, \(d=m/2\), character \((\chi_\eta^{\rm glob})^{-1}\) and
 empty determinant data. It gives a scalar \(c_-(\eta)\)
@@ -746,9 +753,11 @@ the entire lift of \(v_0\otimes 1_{\{X=e\}}\). With this
 datum the split finite norm coefficient at the marked
 places is a positive scalar times the indicator of
 principal level \(\mathfrak m^2\). In the split Schr\"odinger
-model the two inclusions must satisfy \(eD=e\) modulo
-\(\mathfrak m^2\) for their inner product to be nonzero,
-so \(D=1\), and the value there is the positive mass of
+model a nonzero coefficient requires \(X\) and \(XD\)
+to be in the fiber of \(e\). Both have integral left
+inverses, so \(D\) and \(D^{-1}\) are integral. Reduction
+then gives \(eD=e\) and hence \(D=1\bmod\mathfrak m^2\).
+The coefficient there is the positive mass of
 the fiber of \(e\). At the remaining finite places use
 the vacuum. The mixed form of the stable-range norm
 calculation in Corollary~\ref{lem:comparison-rallis-real-convolution}
@@ -821,6 +830,19 @@ order. The bound on the row parameters gives
 \(|\mathbf k|\le 2b+r\le5b\) after the shift by the
 half-sums of roots.
 
+For the small kernel and \(F_i^\natural\) use the definite
+partners \(V^\circ\) and \(V''\), the latter by
+\eqref{eq:comparison-classwise-match} at \(\eta=1\).
+In these realizations the antiholomorphic root operators
+are sums of mixed second derivatives in opposite-sign source
+rows with the same receiver column. They kill the one-sign
+minor polynomials. The compact raising operators kill the
+highest minors by row addition. Compact receiver translates
+commute with both source actions and span the Weyl coordinates.
+This gives holomorphic covariance with the weights just counted.
+For \(F_{\mathrm{hol}}\) the mixed derivatives also vanish,
+since the two signs of the joint harmonic use disjoint columns.
+
 For the opposite-sign gap, put \(a_-=m-j\). If \(a_->0\),
 the row parameter at \(p_j-1\) plus \(w_j(v)\) is at
 least \(h_2\), and the row parameter at \(p_j\) plus
@@ -861,23 +883,25 @@ bound on the compression of that block. A minor on all
 of \(P\) and part of \(N\) has the same modulus as its
 complementary minor within \(N\), again by Jacobi's identity.
 
-For a weight with opposite-sign gap \(c\), subtract the
-maximum weight on \(P\) from all entries. This changes
-the coefficient by a determinant of modulus one.
-The new weights on \(P\) are at most zero and those on
-\(N\) are at least \(c\). In the principal-minor formula
-add a large integer \(L_0\) to the weights on \(P\) so
-that these shifted weights all exceed those on \(N\),
-and divide by \(\det(h_{PP})^{L_0}\). The numerator is
-the product, over integer thresholds \(a>0\), of the
-principal minors on the indices with shifted weight
-at least \(a\). For \(1\le a\le c\) the minor is the
-whole determinant of modulus one. At the remaining
-\(a\le L_0\) it has modulus at most \(e\), by the two
-minor bounds above. For \(a>L_0\) the index set is empty.
-Thus \(|M_{\mathbf u,v}(h)|\le e^{-c}\le (2/\|h\|)^c\).
-For a definite group use \(\|h\|=1\) and the same
-exterior-power bound with \(e=1\).
+With nonincreasing weights within each block and \(P\) first,
+the principal-minor formula is
+\[
+ M_{\mathbf u,v}(h)=(\det h)^{u_n}
+                   \prod_{i<n}\Delta_i(h)^{u_i-u_{i+1}},
+\]
+where \(\Delta_i\) is the leading minor of order \(i\).
+Indeed near the identity the upper factor of the Gauss
+decomposition fixes the highest vector, the lower factor
+fixes its dual line in the pairing, and the diagonal factor
+gives the displayed character. Polynomial vectors are analytic
+for this calculation, since \(j\) applications of a quadratic
+oscillator operator are bounded by a constant to the power
+\(j\) times \(\prod_{i=1}^j(D+2i)\) at initial degree \(D\).
+The only possible negative exponent occurs at \(i=\dim P\),
+where \(|\Delta_i|=e>0\). The identity extends by real
+analyticity. The minor bounds and \(|\det h|=1\) give
+\(|M_{\mathbf u,v}(h)|\le e^{u_1-u_n}\le e^{-c}\).
+For a definite group, \(\|h\|=1\) and the bound is \(1\).
 
 To bound the volume of a norm ball relative to
 \(I_v=\int |M_{\mathbf k,v}|^2\), use the same minor
@@ -895,15 +919,20 @@ that ball. Indeed use a Euclidean net in the real
 \(\|h^{-1}\|=\|h\|\) to convert the ambient net distances
 to distances from the identity. This bounds its volume
 by \(4 I_v\) times the covering number.
-Integrate in shells with decay exponent
-\(10n^3\) at each place and add \(6\nu\) to the
-exponent at the place attaining the maximum norm.
-These exponents are below \(300\nu\). With
-\(I_{\mathbf k}=\prod_v I_v\), the logarithm of the
-factor in the bound is at most
+For \(s=0,6\nu\) and \(c\ge300\nu\), keep \(s+4n^2+1\)
+powers of \(e^{-1}\) at the given place. Summing on
+\(2^a\le\|h\|<2^{a+1}\), \(a\ge0\), bounds the moment
+of degree \(s\), divided by \(I_v\), by
 \[
- 6\nu\log 2+
-  f\bigl(O(n^3)+2n^2\log(2000(n+10b+2)^6)\bigr).
+ 2^{s+8n^2+4}
+   \bigl(2000(n+10b+2)^6\bigr)^{2n^2}.
+\]
+Bound the maximum to the power \(6\nu\) by the sum of the
+local powers and use \(I_{\mathbf k}=\prod_v I_v\). The
+logarithmic loss is at most
+\[
+ 6\nu\log 2+\log f+
+ f\bigl((8n^2+4)\log 2+2n^2\log(2000(n+10b+2)^6)\bigr).
 \]
 For \(n=r\) this is at most \(7\nu\log(5b)\) for large
 \(x\), since \(t=5r\) and \(\nu=2ft^3\). The same
@@ -941,8 +970,8 @@ diagonal ratios are given by the successive ratios of
 \]
 This follows by taking the leading minors of
 \(U_v(z)^*J_v U_v(z)\). The \(p_i\) are positive.
-Writing \(L_i=\log(p_{i+1}/p_i)\), their sum is zero
-and their sum on the positive block is
+The \(L_i=\log(p_{i+1}/p_i)\) sum to zero. By isotropy the squared
+norm on the positive block is \(\|v_v\|^2/2\), so the sum there is
 \(\log(1+(\operatorname{Im}z-1)a_v)\).
 When \(\operatorname{Im}z\ge1\), the \(L_i\) are
 nonnegative on the positive block and nonpositive
@@ -1023,30 +1052,44 @@ The moment bound makes \(K\) bounded. The product
 \[
  \mathcal F(x_0u)M_{\boldsymbol\varsigma}(u)M_{\mathbf v}(u)
 \]
-is holomorphic of weight \(\mathbf k_0\). At \(y=1\) this
-is the holomorphic factor in the integrand defining \(K\). Its mean
-after multiplication by the compensating diagonal
-circle character extracts its value at the origin of
-the complex unipotent coordinates. Thus, with
-\(I_0=\int |M_{\mathbf k_0}|^2\),
+is holomorphic of weight \(\mathbf k_0\). Use the diagonal circle
+\(a_\theta\) with exponents \(o_i=-1-o\) on positive rows and \(o_i=o\)
+on negative rows, in increasing order. For a holomorphic form \(J_0\)
+with diagonal character \(\chi_{\mathbf u}\), write \(h=L_0D_0U_0\)
+in the dense complex Gauss cell. Right upper triangular covariance
+expresses \(\chi_{\mathbf u}(a_\theta)^{-1}J_0(za_\theta h)\) as the
+evaluation on \(a_\theta L_0a_\theta^{-1}\) times
+\(\chi_{\mathbf u}(D_0)=M_{\mathbf u}(h)\).
+For \(\zeta=e^{2\pi i\theta}\) the lower factor contracts holomorphically
+to \(1\) at \(\zeta=0\). The matrix-ball coordinate is multiplied on
+the left by \(\diag(\zeta^{o_i})_{i\in N}\) and on the right by
+\(\diag(\zeta^{-o_i})_{i\in P}\), so its norm stays below one on the
+closed disk. Cauchy's formula and continuity give the mean
+\(J_0(z)M_{\mathbf u}(h)\) for every \(h\). Haar invariance and
+diagonal covariance of \(M_{\mathbf u}\) then give
+\(\int J_0(zh)\overline{M_{\mathbf u}(h)}\,dh
+=J_0(z)\int|M_{\mathbf u}|^2\).
+At \(y=1\), with \(I_0=\int |M_{\mathbf k_0}|^2\), this gives
 \[
  K(1)=C(1,1)\mathcal F(x_0) I_0\ne0 .
 \]
 
 We next approximate \(C(u,y)\) by kernels of modulus
-\(\mathfrak m^2\). For the moved pair \((x_0,(x_{\mathrm{pt}},1))\)
-the first minimum of the Hom lattice is at least
-\[
- \frac{\lambda(C^\pm_{x_0})\lambda(T'_{(x_{\mathrm{pt}},1)})}
-      {6N_1(f\dim C^\pm)^2\dim C^\pm\dim T'} .
-\]
-Indeed a nonzero integral homomorphism has a nonzero
-value on some short basis vector of its domain. The
-lengths of those vectors are bounded by the short-basis
-constant divided by the domain minimum. Estimate the
-norm of that image by the operator norm of the homomorphism
-in the coefficient frames. The fixed padding has minimum
-one. If \(\lambda(W_{j,x_{\mathrm{pt}}})\ge(5b^{24})^{-1/2}\), the
+\(\mathfrak m^2\). For the moved pair \((x_0,(x_{\mathrm{pt}},1))\),
+let \(L_C,L_T\) be the source and target lattices, with Euclidean
+first minima \(\lambda_C,\lambda_T\). The Euclidean dual of \(L_C\)
+is \(2J_C\mathfrak D_E^{-1}L_C\) by Hermitian self-duality,
+where the signature matrix \(J_C\) is a Euclidean isometry.
+Since \(N_1d\in\mathfrak D_E\), the dual minimum is at least
+\(\lambda_C/(N_1d)\). Euclidean transference
+\cite[Theorem~2.1]{BanaszczykTransference} gives
+\(2f\dim C^\pm\) independent vectors of length at most
+\(2f\dim C^\pm\,N_1d/\lambda_C\). A nonzero integral
+homomorphism takes one of these to a nonzero point of \(L_T\).
+The Hom minimum is thus at least
+\(\lambda_C\lambda_T/(2f\dim C^\pm\,N_1d)\).
+The fixed padding has minimum one. If
+\(\lambda(W_{j,x_{\mathrm{pt}}})\ge(5b^{24})^{-1/2}\), the
 nonzero displacements in the Fourier pairing have
 real Euclidean length at least \(M_0=b^7 x\).
 In fact multiplication by \(N_1/\overline{\pi_g}^{\,2}\)
@@ -1073,43 +1116,47 @@ Use the residue datum
  \overline{\mathcal K^{C^\pm,T'}_{\upsilon_1^m,b_{\rm car}}
            [\Psi_t,P_0](x_0,(x_{\mathrm{pt}},1))}\,\Psi_t ,
 \]
-where \(P_0\) is the polynomial of \(v_0\). Poisson summation
-expands the resulting kernel as the sum of pairings with
-Heisenberg translates by rational displacements in the moved
-Hom lattice coordinates. In the pairing for \(\Psi_t\), the
-finite vacuum forces the displacement to be integral in Weil
-coordinates and multiplies its real pairing by \(\Psi_t\) of its
-residue. This follows from the translation action in the split
-model, with phase \(\mathbf e_R(\tr(tX))\), and the vacuum at all
-other places. The displayed average keeps exactly the terms of
-zero residue by additive orthogonality. The zero displacement
-has coefficient one and gives \(C(u,y)\). All other terms
-are on the separated lattice just estimated.
-If \(a\) is the number of complex Fock variables,
-\(D\) the polynomial degree, \(w\) a real displacement
-and \(G\) the induced real isometry in the signed
-model, the Fock estimate for a term is
+where \(P_0\) is the polynomial of \(v_0\). In rational Schrödinger
+coordinates, sum the Heisenberg pairings over rational positions and
+momenta. Poisson summation in the momenta restricts the position
+integral to rational points, and summation over the position shifts
+gives the product of the conjugated theta evaluation and the theta
+evaluation. Self-dual additive measure gives coefficient one.
+
+Weil covariance moves the common finite arguments to the displacements.
+In the pairing for \(\Psi_t\), the finite vacuum requires integrality
+in Weil coordinates. At the marked places \(\mathbf e_R(\tr(tX))\) contributes the character of the
+position residue. The average over \(t\) therefore restricts the
+position to zero modulo \(\mathfrak m^2\) in the specified split
+factors. The zero displacement gives \(C(u,y)\) with coefficient one,
+and the other terms are on the separated lattice.
+Let \(a\) be the number of complex Fock variables, \(D\) the
+polynomial degree, \(w\ne0\) a real displacement and \(G\) the
+induced real isometry. In these coordinates take the self-adjoint
+field operator \(Q=(a_e+a_e^*)/2\) in the direction
+\(e=w/\|w\|\), where \(a_e\) is annihilation in that direction.
+Then \(\rho(w)^*Q\rho(w)=Q+\|w\|\).
+On vectors of degree at most \(D\), iterating the creation
+and annihilation bounds gives
+\(\|Q^{2N_*}v\|\le(D+2N_*)^{N_*}\|v\|\).
+Weil covariance gives the same bound for \(\omega(G)v\)
+with an additional factor \(\|G\|^{2N_*}\).
+Split the pairing by the spectral projection onto
+\(|Q|\ge\|w\|/2\). On its complement the translation puts the
+second vector in the corresponding tail before translation.
+The moment bound on the two tails and Cauchy--Schwarz give
 \[
  |\langle v,\rho(w)\omega(G)v\rangle|
- \le \|v\|^2\|G\|^{a+2N_*}
-       \left(\frac{4(D+a+N_*)}{\|w\|^2}\right)^{N_*}.
+ \le 2\|v\|^2\|G\|^{2N_*}
+       \left(\frac{4(D+2N_*)}{\|w\|^2}\right)^{N_*}.
 \]
-In the Gaussian integral use Cauchy--Schwarz with
-both Gaussian arguments dilated by
-\((1+N_* /(D+a))^{-1/2}\). Homogeneity gives the
-\(L^2\) cost
-\((1+N_* /(D+a))^{D+a}\|v\|^2\).
-The remaining Gaussian is bounded by
-\(\exp(-N_*\|w\|^2/[4(D+a+N_*)\|G\|^2])\), since
-the arguments differ by \(w\) after the linear change
-\(G\). Use \(e^{-z}\le(N_*/(ez))^{N_*}\) and the
-determinant bound \(\|G\|^a\).
 Here \(a<N_*\). Disjoint balls of radius \(M_0/2\)
 give at most \((1+2R/M_0)^{2a}\) points of length
 at most \(R\). Integrating this counting bound against
 \(R^{-2N_*}\) bounds the separated sum of
 \((M_0/\|w\|)^{2N_*}\) by \(9^{N_*}N_*\).
-Thus there is a residue function \(\Psi_{x_{\mathrm{pt}}}\) for which
+Since \(2N_*36^{N_*}\le100^{N_*}\), there is a residue
+function \(\Psi_{x_{\mathrm{pt}}}\) for which
 the kernel differs from \(C(u,y)\) by at most
 \[
  \|v_0\|^2\delta_0\,\|u\|^{6\nu}\|y\|^{6\nu},
@@ -1120,16 +1167,16 @@ Here the padded embedding does not increase the
 operator norm.
 
 Use this kernel in the integral defining \(K\).
-Reproduction on \(C^\pm\) expresses the integral
-as a sum of periods against the flat kernels.
-Its input is the product of \(\mathcal F\) with the
-kernel just constructed, a rapid form of level
-\(\mathfrak m^2\). In the resulting periods the
-finite datum is the product of \(\Psi_{x_{\mathrm{pt}}}\) and the
-flat inclusion indicator, and the polynomial adds
-the ordered flat determinants. The perfect trace
-pairing of the residue matrix spaces writes this
-datum as a linear combination of the \(f_i\).
+The product of \(\mathcal F\) and the new kernel is a rapid form of
+level \(\mathfrak m^2\). Reproduction on \(C^\pm\) expresses its
+integral as a linear combination of periods against the flat kernels,
+with coefficients depending on \(x_0\) and the flat data. By direct sum of
+the splitting characters and oscillator data, the product of the
+kernels is the kernel on \(T'\oplus I^\flat\). Its finite datum is
+the product of \(\Psi_{x_{\mathrm{pt}}}\) and the flat inclusion
+indicator, and the polynomial adds the ordered flat determinants.
+The perfect trace pairing writes the residue datum as a linear
+combination of the \(f_i\).
 The class and row-list choices span the flat
 compact orbit as above. Thus the resulting
 \(K_{x_{\mathrm{pt}}}(y)\) is a linear combination of
@@ -1183,15 +1230,57 @@ a split place of \eqref{eq:fit-split-test}. Since the
 descent intertwines the marked projector, its value
 on \(\Xi\) lies in the good space. Pairing this value
 with every good form shows that the descent is zero.
-This conclusion holds for every real Fock polynomial
-with the original finite data, on taking each
-conjugated coordinate of \(\Xi\). Indeed the joint
-highest polynomial gives the displayed descent. Its
-right real translates give the identity on the cyclic
-lowest Weyl vector of the definite receiver, whose
-translates span the receiver Weyl representation. The
-real oscillator pairing against these vectors is the
-projection onto the same joint harmonic component.
+Keep the finite descent datum \(f_{\eta,f}\) fixed. Let
+\(K_V=U(V)_\infty\) and let \(\mathcal E_\Xi\) be the space
+spanned by the right \(K_V\)-translates of the highest scalar
+coordinate of \(\Xi\). For \(\Xi\ne0\) this is a copy of the
+receiver type of the joint highest vector \(v_j\), by the
+intertwining map from the irreducible Weyl representation
+to the scalar coordinates. For \(\xi\in\mathcal E_\Xi\) put
+\[
+ \mathcal D_\xi(f_\infty)(g_S)=
+ \int_{[U(V)]}\overline{\xi(g)}
+           \Theta_{f_\infty\otimes f_{\eta,f}}(g_S,g)\,dg .
+\]
+The vanishing descent is \(\mathcal D_\xi(v_j)\)
+for the highest coordinate, up to the nonzero Schur and
+volume factors of Lemma~\ref{lem:comparison-rallis-injective}.
+Right translation and Haar invariance give
+\[
+ \begin{aligned}
+ \mathcal D_\xi(\omega(h,1)f_\infty)(g_S)&=\mathcal D_\xi(f_\infty)(g_Sh),
+       &&h\in U(W_j)_\infty,\\
+ \mathcal D_\xi(\omega(1,k)f_\infty)&=\mathcal D_{R(k^{-1})\xi}(f_\infty),
+       &&k\in K_V .
+ \end{aligned}
+\]
+The compact torus in the second identity allows only the
+weight of \(v_j\) in \(\mathcal E_\Xi\). That highest
+weight line has multiplicity one, so \(\mathcal D_\xi(v_j)=0\)
+for every \(\xi\).
+
+On compact sets of \(g_S\), choose compact representatives for
+\([U(V)]\). The finite translates of \(f_{\eta,f}\) have common
+compact support, so the rational Schr\"odinger variables lie
+in a fixed lattice. The real Weil operators are equicontinuous
+on Schwartz space on these sets, by their expressions in
+symplectic charts as Fourier transforms, linear substitutions
+and quadratic multipliers. Summing \((1+\|z\|)^{-M}\) for \(M\)
+larger than the real lattice dimension bounds the absolute
+theta sum by a Schwartz seminorm. The same holds after any
+fixed number of derived Weil operators, which are quadratic
+in position and differentiation. This gives continuity in the
+test and permits differentiation of the first translation identity.
+
+By compact-member oscillator duality
+\cite[\S3, (3.9)(a)]{HoweDuality}, \(v_j\) generates its
+receiver isotypic polynomial space under \(K_V\) and the
+enveloping algebra of the source. The two translation
+identities give zero on this space. Compact Schur orthogonality
+gives zero on the other receiver types. Finite Hermite sums
+are dense in Schwartz space, so the descent vanishes for every
+real Schwartz test with \(f_{\eta,f}\) and every conjugated
+coordinate of \(\Xi\).
 
 At a marked place a reflection sum with row \(l\ne0\)
 is the sum of
@@ -1201,221 +1290,33 @@ In fact, after a choice of complement to \(\ker l\)
 this is the projection onto the \(\psi_w\)-line
 in the restriction to the unipotent radical and the
 rank-one Levi factor, multiplied by the subgroup order.
-Green's characteristic map for parabolic induction
-\cite[Theorems~13 and~14]{Green} identifies the multiplicity with the coefficient
-having the linear factor labelled by \(\psi_w\).
-Every label of \(e_0\) excludes that factor, since
-\(\psi_w=\omega_w^j\) has order dividing \(M_\omega\).
-This proves the assertion for a tensor with an arbitrary
-reflection sum at the other marked places.
+By Frobenius reciprocity a nonzero projection can occur only in a
+constituent of parabolic induction with \(\psi_w\) on the rank-one Levi
+factor. Every such constituent has that degree-one label by Green's
+induction formula \cite[Theorems~13 and~14]{Green}. The labels of
+\(e_0\) exclude it since \(\psi_w=\omega_w^j\) has order dividing
+\(M_\omega\). Reflection sums at the other marked places commute
+with this projection.
 
-The marked reflection identities and the nontriviality
-of \(\psi_w\) at every twist place extend the descent
-vanishing to all finite data that are the vacuum away
-from the original level and its conjugate. Locally it suffices
-to work on residue boxes
-\(X+t_0\operatorname{Mat}_{n,r}(\OO_w)\) for a local
-parameter \(t_0\ne0\). Write \(D=1\) at a marked place;
-at a twist place let \(D\) multiply rows outside the
-prescribed block by a uniformizer. Put the columns of
-\(\binom{DX}{t_0 I_r}\) in primitive form by changing
-their basis over the local field. If the reduction of
-their span contains the specified \(r\)-frame in the
-upper block, make a further integral basis change so
-that the reduction is that inclusion. Denote the total
-change of columns by \(A\). Then \(DXA\) has reduction
-\(e\) and \(t_0 A\) has reduction zero. At a twist
-place the rows of \(XA\) outside \(e\) are integral
-because \(DXA\) has zero reduction there. Thus \(XA\)
-is integral, lies in the support of the original datum,
-and its box lattice \(t_0\operatorname{Mat}_{n,r}(\OO_w)A\)
-is contained in the original congruence lattice.
-Expand the translate of the original datum in these
-boxes. For another integral frame \(X'\) in its support,
-\(1+(X'-e)e^{\mathsf t}\) takes \(e\) to \(X'\) and
-preserves the box lattice. At a marked place it
-reduces to the identity. At a twist place its block
-on the designated rows is \(e^{\mathsf t}X'\), and
-its transpose preserves the span of the designated
-rows. Equivariance gives the same descended value on
-each summand after its determinant weight is inserted.
-Thus the old descent is a nonzero multiple of the value
-on the given box.
+The finite test has the indicated inclusion at the marked places
+and the determinant character of \(\eta_w\) on each twist block.
+The finite extension in Section~\ref{sec:comparison-rallis}
+therefore gives vanishing for all data which are vacuum off this
+level and its conjugate.
 
-Otherwise a row \((l_0,l_1)\) of the integral left
-annihilator has \(l_0 e\ne0\) modulo the uniformizer,
-where \(e\) is the coordinate inclusion. The relation
-\(l_0DX=-t_0l_1\) shows that \(1+eul_0D\) preserves
-the box. At a marked place it acts in the first block
-as \(1+u(l_0e)\). Summing with the inverse determinant
-weights gives the reflection sum. Thus the box's
-descended value is zero. At a twist place \(l_0D\)
-vanishes off the marked rows on reduction; varying
-\(u\) makes the first-block determinant any prescribed
-nonzero residue. Choose one on which \(\psi_w\ne1\).
-The value on the box is equal to itself times that
-nontrivial character value, hence vanishes. The
-annihilator and the permitted basis changes exist by
-elementary divisors over \(\OO_w\); the lower block
-\(t_0I_r\) ensures full column rank. Finite linear
-combinations of boxes give the claimed extension.
+Apply the descent argument of Section~\ref{sec:comparison-rallis}
+with \(r_0=r\), \(N=n''\), and \(a_0=a_j\).
+The split test \eqref{eq:fit-split-test} gives the annihilation condition
+with parameter of modulus \(q^{1+r/2-n}\). Since \(n=r+t>2r+2n''+3\),
+the descents also vanish on \(W_j\oplus\mathbb H^{n''}\).
 
-Adjoin \(p\) hyperbolic planes to \(W_j\), with its
-splitting character multiplied by \(\upsilon_1^p\),
-and write \(d_p=r+2p\). We claim that the descents of the
-conjugated coordinates of \(\Xi\) to these spaces
-vanish for \(0\le p\le n''\) for the same allowed finite
-supports. At \(p=0\) this is what we have proved.
-For \(p>0\), the term obtained by averaging the
-oscillator along one new isotropic line is a descent
-to \(d_{p-1}\) with a translated datum and is zero.
-This is seen by writing the line coordinate in the
-mixed model. Integrating translations along its
-isotropic direction sets the dual coordinate to zero;
-the remaining oscillator is that of the orthogonal
-complement of the plane. An Iwasawa decomposition in
-this plane gives only a Levi determinant multiplier
-and compact translates of the same vacuum off the
-level. The induction hypothesis applies to all of them.
-
-The remaining descent is bounded. Write \(H_{\min}\) for the
-reciprocal of the first minimum of the moved source
-lattice. When \(H_{\min}>2\) it contains a nonzero vector
-\(\xi\) of length at most \(2/H_{\min}\). Its Hermitian square
-is integral and has modulus less than one at every real
-place, so it vanishes. Transport the new isotropic line
-to \(E\xi\) by a rational isometry. With \(d\) a short
-basis of the moved definite lattice and \(c=\xi\), write
-\(d',c'\) for their coordinates at the two arguments of
-the kernel. The isotropic Heisenberg translations in the
-moved Hom space now have the form
-\(\rho(d'z(c')^*J)\) for an adelic column \(z\), with
-\(J\) the source sign form. Their product has no phase,
-since \((c')^*Jc'=0\). Rational translation acts trivially
-on the theta functional. The mean over \(z\bmod E^{\dim V}\)
-is the same zero-term projection as before, by change of
-basis from \(d\) to the rational receiver coordinates.
-
-Let \(L\) be theta evaluation after the two translations of
-the arguments, minus this mean. Then the mean of
-\(L(\rho(d'z(c')^*J)u)\) is zero for every test vector \(u\).
-Consequently \(L(u)\) is the average of
-\(L((1-\rho(d'z(c')^*J))u)\), and this equality can be
-iterated. Choose compact representatives of the additive
-quotient, then multiply by a fixed nonzero integer \(M\).
-Multiplication by \(M\) preserves its probability measure.
-The finite coordinates of \(d'\) and \(c'\) are integral, so
-\(M\) can be chosen to put all these finite translations in
-the subgroup fixing the finite datum. This choice is uniform
-in the two arguments. The real translation vectors then have
-length \(O(H_{\min}^{-1})\), since the definite lattice has first
-minimum one and hence a bounded short basis. Iterating the
-mean with \(A\) factors therefore gives a Schwartz seminorm
-\(O(H_{\min}^{-A})\) by the fundamental theorem of calculus in the
-real Heisenberg parameters. Choose \(A\) above the polynomial
-moderate-growth exponent of theta evaluation. Bounded height
-has compact reduction, so this bounds the remaining descent
-everywhere. The other argument ranges over a compact definite
-quotient, and integration against its bounded coefficient
-preserves the bound.
-
-It remains to use \(H_w(s_w)\). Write
-\(\mathsf F_d(\xi,v)=q_v^{d/2}\xi_{\rm bc}(\varpi_v)
-\upsilon(\varpi_v)^{-d}\) for the uniformizer scalar of
-rank \(d\) and character \(\xi\).
-Conjugation of the coordinates of \(\Xi\) changes
-\(s_w\) to \(X=\overline{s_w}\). Pairing in the theta
-integral then moves \(H_w(X)\) to \(H_{\bar w}(X)\),
-since the invariant bilinear pairing sends each lattice
-coset to its inverse coset. At \(\bar w\), the test vector
-is vacuum. Put
-\(A_p=\mathsf F_{d_p}(a_j\upsilon_1^p,\bar w)\),
-\(A_T=\mathsf F_n(1,\bar w)\) and \(q=\operatorname{N}w\).
-The split Hecke transfer can be read by counting the
-basic lattice cosets in the finite oscillator model.
-On reduction to a matrix of rank \(a\), the terms of
-the target polynomial give
-\(\prod_{l<n-a}(1-q^l A_p X)\).
-To see the count, the cosets of index \(q^j\)
-that preserve the given residue matrix are subspaces
-of codimension \(j\) containing its image. Weighting
-them by \(q^{j(j-1)/2}(-A_pX)^j\) gives the product by
-the Gaussian binomial formula. The source polynomial at \(w\) gives the rank-\(d_p-a\)
-product with scalar \(A_T X'\). With
-\(X'=q^{n-d_p}A_p X/A_T\), this is the part of the
-target product with \(n-d_p\le l<n-a\). Thus the
-additional scalar in the transfer is
-\(\prod_{l<n-d_p}(1-q^l A_pX)\).
-
-For the test here \(|X|=q^{1+r/2-n}\).
-Since \(|A_p|=q^{d_p/2}\) and \(|A_T|=q^{n/2}\), at
-\(p>0\) each additional scalar factor
-is nonzero, since \(|q^l A_pX|\le q^{-p}\), and
-\(q^{d_p+1}|X'|\le1\) since
-\(n>2r+2n''+3\). The bounded spherical descent is
-therefore killed by a rank-\(d_p\) Hecke polynomial
-at a parameter of that size. Its constant coefficient
-is the identity. The sum of the moduli of all the
-nonconstant terms in its coset expansion is bounded by
-\[
- \prod_{l<d_p}(1+q^l|X'|)-1
- \le \exp(1/(q(q-1)))-1<1 .
-\]
-The supremum norm of a bounded function satisfying
-this relation is at most that factor times itself.
-Hence the descent vanishes. This proves the claim
-by induction at the given split test place.
-
-To pass from this descent statement to a period, let
-\(V=V''\oplus V^\circ\) and consider a continuous
-automorphic function \(Y\) on \(U(V)\) fixed by the
-integral compact group away from the original level.
-If its descents to the split hyperbolic space of
-\(n''\) planes vanish for data vacuum off that level,
-then
+The complementary-period argument of the same section applies
+with \(V_1=V''\), \(V_2=V^\circ\). For a coefficient \(Y\) with
+the indicated vanishing descent to \(\mathbb H^{n''}\) it gives
 \begin{equation}\label{eq:comparison-complementary-period}
-          \int_{[U(V^\circ)]}Y(\diag(h_1,h))\,dh=0
+          \int_{[U(V^\circ)]}Y(\operatorname{diag}(h_1,h))\,dh=0
 \end{equation}
-for every \(h_1\). In the mixed model of the hyperbolic
-space, take the Fourier coefficient on the center of
-the Siegel unipotent for the Gram matrix of the
-coordinate embedding of \(V''\). Integrating the
-center retains exactly the rational frames with that
-Gram matrix. Witt extension makes them one orbit, with
-stabilizer \(U(V^\circ)\). Unfolding expresses the
-coefficient as the integral of the \(U(V^\circ)\)
-period against a test function of the frame
-\(k^{-1}e_{V''}\). The Fourier measure here is the
-probability measure on the unipotent quotient.
-
-Translate the frame test by \(\diag(h_1,1)\), so that the
-desired frame is the coordinate frame of the translated
-test. Off the level the vacuum imposes integral frames of unit
-Gram matrix. Such frames are in one integral compact
-orbit: at split places extend unimodular columns and
-dual rows to inverse bases, and at nonsplit places
-extend the orthonormal columns in the unimodular
-Hermitian lattice. The latter reduction and lift use
-the norm and trace on units of the unramified
-quadratic extension. Thus the period on this part
-depends only on the frames at infinity and at the
-level. Use the square of the absolute value of the
-vacuum multiplied by additive characters of the
-frame entries at these places. Those characters
-separate the frames. Their span is dense on
-each compact subset, by Fourier inversion for the
-finite coordinates and Stone--Weierstrass on the
-compact real frame set. The Gaussian is positive near
-the prescribed frame. If the period there were nonzero,
-its quotient by that value would have positive real
-part in a neighborhood on the frame orbit. Insert
-a nonnegative function supported in that neighborhood,
-approximating it by the indicated character tests.
-The orbital integral is then nonzero. This contradicts
-vanishing of the Fourier coefficient and proves
-\eqref{eq:comparison-complementary-period}. The
-compactness of the definite quotient and the Gaussian
-bound justify this localization and the unfolding.
+for every \(h_1\).
 
 Apply this result to the product of the theta kernel
 on \(W_j\times V\) with the conjugated coefficients of

@@ -86,10 +86,13 @@ They give test forms \(\Xi_\phi\), for each embedding
 \end{equation}
 Here \(\eta=\vartheta_\iota^j\), and \(\rho_2\) is the ratio
 for the rank-four weight-zero lift with residue character
-\(\omega\) at the chosen places. Each test form in
-\eqref{eq:rank-one-depth-test} is integral at all embeddings
-over \(\ell\) and satisfies the split-place test for the line
-\(\C F_\eta\).
+\(\omega\) at the chosen places.
+We construct \(\Xi_\phi\) in the original receiver lattice at every
+embedding over \(\ell\). At each split \(w\) in \eqref{eq:fit-split-test}
+it is orthogonal to \(\im e\cap\ker H_w(s_w)\cap\ker\theta_\eta\),
+where \(e\) is the rank-one marked idempotent and \(\theta_\eta\)
+is descent to all forms on \(U(I_1)\). An unnormalized sum of
+translates then gives \eqref{eq:fit-split-test} with \(Z=\C F_\eta\).
 
 The occurrence of the same \(p_0\) in all these inequalities is
 essential. The coefficient used in the rank-\(12\) kernel is a
@@ -490,47 +493,345 @@ For the Weyl pairing the monomial with index
 since the jet pairing itself contributes
 \(\prod_{v,j}\gamma_{v,j}!\).
 
-Averaging the resulting coefficient over
-the rank-one class set gives a character whose Fourier coefficient
-has at least the original \(\ell\)-adic size. Indeed, the sum of
-the normalized Fourier coefficients recovers the original value.
-Each character of this class set extends to a tame character with
-the allowed support over \(g\). In the comparison with the
-rank-\(2h'\) kernel split the definite coordinates into blocks
-of ranks \(12,4,4,2h'-20\). The normalized Hecke values from the last
-two blocks are taken at the trivial twist, and the rank-four block
-with residue character \(\omega\) contributes \(\rho_2(\eta)\).
-For the two trivial-twist factors, write \(a(\chi),b(\chi)\)
-for their normalized values at the characters of the finite group
-of tame characters. If the Fourier coefficient uses \(\chi_0\),
-then
+\paragraph{Construction of the tests.}
+Let \(n=2h'\) and \(d_*=\sum_v d_v\). Write \(K_\eta(u)\) for the
+unscaled receiver kernel form at the finite source point \(u\),
+whose source and receiver splitting characters are \(1\) and
+\(b_\eta=\nu_{j,0}\eta\upsilon_1^{h'}\). Scalar products are linear
+in the second argument. With \(u\) ranging over the fixed marked
+classes of \(U(I_1)\), the normalizations of
+Section~\ref{sec:fit-euler-insertion} give
 \[
- \prod_\chi a(\chi)b(\chi_0\chi^{-1})
-   =\left(\prod_\chi a(\chi)\right)\left(\prod_\chi b(\chi)\right).
+ F_\eta=\kappa_0^{\,n}(\bar\pi_g c_{\rm jet})^{d_*}
+              \sum_{[u]} K_\eta(u),\qquad
+ (\theta_\eta Y)(u)=\langle K_\eta(u),Y\rangle .
 \]
-At least one term has absolute value at least that of the geometric
-mean at the fixed embedding. Thus \(p_0\) can be chosen to be
-\(t_0\) times the normalized rank-four value at \(1\) and an
-appropriate root of this fixed product. Both the magnitude of
-every conjugate of that root and those of the normalized flat
-values are bounded by the corresponding maxima among the factors.
-In \eqref{eq:rank-one-depth-test} the passage from the three
-blocks to an integral form on the larger group uses the
-adjunction identity for the product of their kernels.
-The power \(N_g^2\) comes from normalizing that adjunction and
-the average over \(U(1)\).
+The receiver datum in the class sum is the chosen column indicator
+at \(S_g\) and the residue character of \(\eta\) on the designated
+coordinate at \(Q(\eta)\), extended by zero on nonunits.
+Expanding the latter in source translates gives the expression with
+first coordinate equal to one at \(Q(\eta)\) used above.
+Each \(K_\eta(u)\) depends only on the marked source class.
+At a marked place a principal-level unit fixes the column and residue
+character. At a twist place the determinant datum cancels the inverse
+source character of a source unit. Elsewhere the finite vacuum is
+invariant. The theta identity gives rational source invariance, with
+the degree \(d_v\) canceling the real character at each \(v\).
 
-The rank-one denominator estimate for this line costs
-\(B_\ell\log\ell\). It also bounds the pairing of two such tests
-with \(N_g\operatorname{pr}_{\C F_\eta}\) between them.
-For this version take the sum of the right test over central
-translates by representatives of the \(N_g\) initial classes,
-with the inverse of the central character on each translate.
-The representatives may be chosen in an integral chart above
-\(\ell\). Central translation in those charts preserves the Weyl
-lattice, the good idempotent, and the Hecke test. The sum acts by
-\(N_g\) on the line and leaves the right test integral. Therefore
-the rank-one estimate applies once to the sum.
+Split \(I_n\) into the standard blocks of ranks \(12,4,4,n-20\).
+Denote the three auxiliary blocks by \(2,3,4\), and their ranks
+by \(n_2,n_3,n_4\). Give block \(2\) the splitting character
+\(b_2=\chi_g\eta\). The other two blocks will have weight-zero
+splitting characters \(\psi_3,\psi_4\) from the character group
+\(\mathcal X_g\) of the fixed marked class group of \(U(I_1)\).
+For each auxiliary block of rank \(2z\), the preceding construction
+at zero jet degree uses \(\nu=\lambda\upsilon_1^{-z}\) before the
+rank shift for a weight-zero splitting character \(\lambda\). Let \(F_i\)
+be the scaled zero-degree lift on block \(i\), \(K_i(u)\) its
+unscaled kernel, and put
+\[
+ A_i=\frac{M_g D_i^2}{q_i^{\,n_i-1}}\|F_i\|^2,\qquad
+ q_2=\operatorname{N}Q(\eta),\quad q_3=q_4=1.
+\]
+Here \(D_i\) is \(D_P\) for that block from
+Section~\ref{sec:fit-euler-insertion}. Write \(A_2(1)\) for
+the value of the same block before twisting by \(\eta\).
+The exact norm formula gives \(A_2/A_2(1)=\rho_2(\eta)\).
+
+Use the finite point \(x_0\) and the multi-index \(\gamma\) obtained
+from the coefficient bound above. Thus
+\(\sum_a\gamma_{v,a}=d_v\) for each \(v\). For a character
+\(\psi\in\mathcal X_g\), let \(J_{\gamma,\psi}(u)\) be the
+unscaled rank-\(12\) kernel with monomial \(X^\gamma\),
+marked indicator \(\mathbf1_{x_0}\), vacuum away from the
+marked places, and splitting characters \(1\) and
+\(b_\eta/(b_2\psi)\). Put
+\[
+ B_\gamma=\frac{\prod_v d_v!}{\prod_{v,a}\gamma_{v,a}!},\qquad
+ C_\gamma(u)=
+   \kappa_0^{12}(\bar\pi_g c_{\rm jet})^{d_*}
+                B_\gamma J_{\gamma,1}(u).
+\]
+The coefficient of \(X^\gamma\) is the Fock pairing with
+\(X^\gamma/\prod_{v,a}\gamma_{v,a}!\). Hence the preceding
+coefficient bound is
+\(|\phi(C_\gamma(1))|_\ell\ge|\phi(t_0)|_\ell\ell^{-F_\ell^0}\).
+Changing the splitting character on the second member by
+\(\psi^{-1}\) multiplies the kernel by \(\psi(u)\), since the
+source determinant occurs inversely. In particular
+\(J_{\gamma,\psi}(u)=\psi(u)J_{\gamma,1}(u)\).
+
+For the fixed class representatives \(u\), take a translate
+\(z\) so that the representative of the identity class is
+sent to \(1\). Finite Fourier inversion at that class writes
+\(C_\gamma(1)\) as the sum over \(\psi\in\mathcal X_g\) of
+\[
+ \frac1{N_g}\sum_{[u]}\psi(uz)C_\gamma(uz).
+\]
+By the nonarchimedean triangle inequality some summand has at least
+the required \(\ell\)-adic absolute value. Choose a nonzero \(V_0\)
+satisfying
+\[
+ V_0^{|\mathcal X_g|}
+   =\left(\prod_{\chi\in\mathcal X_g} A_3(\chi)\right)
+      \left(\prod_{\chi\in\mathcal X_g} A_4(\chi)\right).
+\]
+The values in these products are nonzero by the exact norm
+formula. Since \(\chi\mapsto\psi\chi^{-1}\) permutes
+\(\mathcal X_g\), there are \(\psi_3\psi_4=\psi\)
+with \(|\phi(A_3(\psi_3)A_4(\psi_4))|_\ell
+\ge|\phi(V_0)|_\ell\). Use these two characters in blocks
+\(3,4\), and write \(A_3,A_4\) for the resulting values. The
+splitting characters in the four blocks multiply to
+\[
+ (b_\eta/(b_2\psi))\,b_2\,\psi_3\,\psi_4=b_\eta .
+\]
+In particular, the first, third and fourth factors are
+unramified at \(Q(\eta)\), and the second factor accounts
+for the whole residue character there. Only the first factor
+has a nonzero archimedean jet degree.
+
+Let \(e_i\) be the designated basis column of block \(i\), and
+let \(e_*\) be the original designated column of \(I_n\).
+Choose an integral compact element \(A\), supported on the
+marked and twist pairs, as follows. At each marked place its
+reduction sends \(e_*\) to the column
+\((x_0,e_2,e_3,e_4)^{\mathsf t}\) assembled from the four
+blocks. This is a nonzero column and extends to a residue
+basis. At a twist place take a permutation with
+\(A^{\mathsf t}e_2=e_*\), where \(e_2\) is embedded in the
+full frame. Thus \(e_*^{\mathsf t}A^{-1}\) reads the designated
+row of block \(2\). At conjugate places
+take the dual matrices. These choices implement the required
+column at the marked places and the required row at the twist
+places on the original receiver level.
+
+In the Weyl lattice of \(I_n\), let \(v_\gamma\) be the
+coefficient functional for \(X^\gamma\) in the first twelve
+coordinates, in the one-row weights \((d_v)_v\).
+Concretely its coordinates are the coefficients of this
+monomial in the integral basis polynomials. The Fischer
+matrix in a monomial basis is diagonal with entries
+\(\prod_{v,a}\beta_{v,a}!\) on \(X^\beta\); its product
+with the Weyl matrix is the hook number
+\(\prod_v d_v!\). Thus the oscillator polynomial of
+\(v_\gamma\) is \(B_\gamma X^\gamma\). The functional is
+integral and is fixed by any matrix fixing the first
+twelve coordinate columns, since restriction of a
+polynomial to those coordinates is unchanged.
+
+For
+\(h=(1,h_2,h_3,h_4)\) in the four blocks, let
+\(\delta_{hA}(v_\gamma)\) be the point form at \(hA\)
+on the original \(I_n\) level, characterized by
+\[
+ \langle\delta_{hA}(v_\gamma),Y\rangle
+   =\langle v_\gamma,Y(hA)\rangle_{\rm Weyl}.
+\]
+This point form is supported on the class of \(hA\), with value
+the sum of the stabilizer translates of \(v_\gamma\) with the level
+character. It is the adjoint of evaluation with the class-sum
+stabilizer weight. For block \(i\) let \(a_i(h_i)\) be its class stabilizer
+order. Define
+\[
+ \Xi_\phi=
+ \sum_{[h_2],[h_3],[h_4]}
+ \left(\prod_{i=2}^{4}
+     \frac{M_gD_i^2q_i^{\,1-n_i}}{a_i(h_i)}F_i(h_i)\right)
+          \delta_{hA}(v_\gamma),
+\]
+where the classes are at the respective original receiver
+levels of the three auxiliary blocks. Choose the three
+sets of representatives integral above \(\ell\). The point
+forms then have integral Weyl values at every embedding above
+\(\ell\). In the chart of \(hA\), their nonzero values are
+sums of integral matrix translates with finite-order
+multipliers, since \(A\) is integral and \(v_\gamma\) is
+integral. Each \(M_g/a_i(h_i)\) is an integer. Indeed reduction
+on the finite class stabilizer is injective at the marked
+principal kernel, by Section~\ref{sec:hermitian-spaces},
+and its finite group order divides \(M_g\). The estimates
+for the individual scaled point kernels in
+Section~\ref{sec:fit-euler-insertion} show that \(D_iF_i(h_i)\)
+is integral at every such embedding. Finally \(\ell\nmid q_i\).
+The resulting sum is integral at every embedding above
+\(\ell\), even though the choice of \(x_0,\gamma,\psi_3,\psi_4\)
+used \(\phi\).
+
+The oscillator on the four blocks factors as the product of their
+oscillators. At each marked place the transported indicator fixes the
+four specified columns. At a twist place the integral unit \(A\)
+substitutes \(A^{-1}T\) with no absolute-value factor, and
+\(e_*^{\mathsf t}A^{-1}T=e_2^{\mathsf t}T\). Thus the determinant
+character is read on block \(2\), and the other blocks are vacuum.
+With polynomial \(B_\gamma X^\gamma\), the point-form pairing against
+\(K_\eta(u)\) is \(B_\gamma J_{\gamma,\psi}(u)\) times the three
+zero-degree block kernels at \((u,h_i)\).
+
+For each block the sum of its kernel forms over the marked
+source classes is \(\kappa_0^{-n_i}F_i\). In fact the pairing
+\(\langle F_i,K_i(u)\rangle\) is independent of \(u\).
+The simultaneous scalar action of the same \(z\) on source
+and receiver leaves all column variables unchanged and
+multiplies the Weil action by \(b_i(z)^{-1}\), where \(b_i\)
+is the receiver splitting character. If \(R_z\) denotes
+right translation by the scalar \(zI_{n_i}\), this gives
+\[
+ K_i(uz)=(b_i(z)R_z)^{-1}K_i(u).
+\]
+Here \(b_i(z)R_z\) is unitary, and the unweighted source class
+sum is invariant under it. Since the source stabilizers
+at the marked principal level are trivial, it follows
+that \(\langle F_i,K_i(u)\rangle
+=\kappa_0^{-n_i}\|F_i\|^2/N_g\).
+Taking the three class sums in the definition of \(\Xi_\phi\),
+with conjugation of their scalar coefficients in the first
+argument, now gives
+\[
+ N_g^3\kappa_0^{\,n-12}\langle\Xi_\phi,K_\eta(u)\rangle
+   = B_\gamma\,A_2A_3A_4\,J_{\gamma,\psi}(u).
+\]
+The source class sum for \(F_\eta\) can use \(uz\) in place
+of \(u\). Multiplying by the scale of \(F_\eta\) and using
+\(A_2=\rho_2(\eta)A_2(1)\) therefore gives
+\[
+ \frac{N_g^2\langle\Xi_\phi,F_\eta\rangle}{\rho_2(\eta)}
+   = A_2(1)A_3A_4\,\frac1{N_g}
+                      \sum_{[u]}\psi(uz)C_\gamma(uz).
+\]
+This proves \eqref{eq:rank-one-depth-test} with
+\(p_0=t_0A_2(1)V_0\), independent of \(\phi\).
+For every auxiliary untwisted value and every complex
+embedding, the logarithm of its absolute value is \(O_{q_0,d}(x^{60})\).
+Indeed, write the marked indicators by finite additive Fourier
+inversion on the integral vacuum and apply
+\eqref{eq:conjugate-vacuum-bound} with zero jet degree. Sum
+using the class-count estimate of Section~\ref{sec:short-comparison}.
+The finite Fourier coefficients have total absolute value
+one, the class weights are at most one, and
+\(\log(M_gD_i^2)\) is polynomially bounded by the same
+estimate. Upon conjugation the squared norm is the class
+sum pairing of the two independently conjugated factors,
+both with this bound. By the definition of \(V_0\),
+\[
+ \log|\sigma(p_0)|\le fmb/k+O_{q_0,d}(x^{60})\le B_0
+\]
+for large \(x\), since \(m^2\le4x\), \(a\ge xb\), and
+\(B_0=fa(\log b)^3/(mk)\) grows faster than any fixed
+power of \(x\).
+
+\paragraph{Split-place orthogonality.}
+Fix \(w\) in \eqref{eq:fit-split-test} and take
+\(Y\in\im e\cap\ker H_w(s_w)\cap\ker\theta_\eta\).
+The original finite datum gives zero descent for every conjugate
+coordinate of \(Y\). At a fixed source point, replacing \(b_\eta\)
+by \(1\) multiplies the descent by a nonzero scalar. The compact
+real receiver integral selects the one-row type of degree \(d_v\)
+at each \(v\), whose oscillator polynomials are spanned by
+translates of \(X_{v,1}^{d_v}\). Weyl covariance moves the compact
+translation to the conjugate coefficient, so every pairing vanishes
+by \(\theta_\eta Y(u)=0\) for all \(u\).
+At a marked place the rank-one reflection sum, on
+\(\im e\), is a multiple of
+\(\sum_{a\in\F_w^\times}\omega_w^j(a)^{-1}=0\).
+Indeed the rank-one label \(X-1\) is the trivial
+representation for the first-block action twisted by
+\(\omega_w^j\), and \(1+ul\) ranges over the invertible
+scalars when \(l\ne0\). The claimed zero also holds
+after applying reflection sums at other marked factors.
+At each twist place the actual residue character
+\(\eta_w\) is nontrivial. The finite extension of the
+descent and the adjoining of planes in
+Section~\ref{sec:comparison-rallis} thus apply.
+Use source rank \(1\), receiver rank \(n\), and \(20\)
+planes. The bound \(n>45=2+2\cdot20+3\) holds in the
+stated range for large \(x\). The split parameter has
+\(|s_w|=q^{3/2-n}\) and the original source splitting
+character is \(1\), so the spherical transfer uses the
+same vacuum and specialization. Accordingly the
+descents of each conjugate coordinate to
+\(I_1\oplus\mathbb H^{20}\) vanish for data vacuum
+off the prescribed places.
+
+In \(\langle\Xi_\phi,Y\rangle\) fix the classes in blocks
+\(2,3\), and expand \(F_4(h_4)\) as its source class sum
+of the flat kernel \(K_4(u,h_4)\). We show that the class
+sum over \(h_4\) of
+\(K_4(u,h_4)\overline{\langle v_\gamma,Y(hA)\rangle_{\rm Weyl}}\)
+is zero for each \(u\). This is the conjugate of the
+relevant sum in the pairing, apart from the fixed
+scalar factors. On the full receiver multiply the
+conjugate coefficient of \(Y(\,\cdot\, A)\) by a theta
+kernel from \(I_1\), formed from the block-\(4\) kernel
+and a kernel on the first twenty coordinates with
+inverse splitting character \(\psi_4^{-1}\).
+The product uses receiver splitting character \(1\).
+The finite datum on the first twenty coordinates is
+vacuum, and there is a choice of its real vector for
+which the kernel is nonzero at the fixed pair
+\((u,(1,h_2,h_3))\). The moved finite vacuum is a nonzero Schwartz
+function. Additive approximation gives a rational point in its
+nonzero set, and the rational points in its finite support form
+a discrete lattice at infinity. A real Schwartz vector at the moved arguments
+can isolate that point. The block-\(4\) polynomial is constant and
+\(v_\gamma\) is fixed by the real block action. The restriction
+is therefore the displayed period integrand times a nonzero scalar.
+
+Multiplying the theta kernels identifies a descent of this product
+to \(\mathbb H^{20}\) with a descent of the conjugate coefficient of
+\(Y\) to \(I_1\oplus\mathbb H^{20}\). The translate \(A\) moves to
+the finite tests and is supported only at marked and twist places.
+The frame-period argument of Section~\ref{sec:comparison-rallis}
+now gives vanishing of the complementary period over \(U(I_{n-20})\).
+Compactness of the definite quotients and the Schwartz bounds justify
+the products and integrations.
+
+The period equals the class sum at the block-\(4\) level times
+its volume. At a marked place that level fixes \(e_4\), hence fixes
+the combined marked column in the original frame after conjugation
+by \(A\). At a twist place block \(4\) is vacuum and its action fixes
+the designated row of block \(2\) exactly. The conjugated action lies
+in the original parabolic level with character one. Elsewhere the
+data are vacuum and the levels maximal. The integrand is invariant
+under the class-sum subgroup, so division by its positive volume
+gives zero and proves the \(\ker\theta_\eta\) orthogonality.
+
+\paragraph{Passage to the original denominator test.}
+On the full receiver put \(\mathcal T(z)=b_\eta(z)R_z\).
+As for the zero-degree blocks, \(\mathcal T(z)\) is
+unitary, \(\mathcal T(z)^{-1}K_\eta(u)=K_\eta(uz)\), and
+\(\mathcal T(z)F_\eta=F_\eta\). Choose the marked
+source representatives \(z\) integral above \(\ell\).
+The scalar \(b_\eta(z)\) is a unit at every embedding
+over \(\ell\): raising \(z\) to the order of its marked
+class leaves a rational norm-one point times a compact
+unit. The rational point is a unit above \(\ell\)
+because \(z\) is, so its archimedean values raised to
+the defining integral weights are units at every
+embedding above \(\ell\). The character of the compact
+unit has finite order. The corresponding central
+translations preserve the Weyl lattices.
+
+Let \(A_\eta'=\sum_{[z]}\mathcal T(z)^{-1}\).
+The central operators commute with \(e\) and with
+the split Hecke polynomials. If
+\(Y\in\im e\cap\ker H_w(s_w)\cap(\C F_\eta)^\perp\), then
+\[
+ \left(\theta_\eta (A_\eta')^*Y\right)(u)
+   =\sum_{[z]}\langle K_\eta(uz),Y\rangle
+   =\left\langle\sum_{[z]}K_\eta(z),Y\right\rangle=0,
+\]
+where translation permutes the marked source classes.
+Thus \(A_\eta'\Xi_{\iota\circ c}\) satisfies
+\eqref{eq:fit-split-test}. It is integral at \(\iota\),
+and its projection onto \(\C F_\eta\) is
+\(N_g\operatorname{pr}_{\C F_\eta}\Xi_{\iota\circ c}\).
+Apply Proposition~\ref{prop:original-level-denominator}
+with left vector \(\Xi_{\iota}\), right vector
+\(A_\eta'\Xi_{\iota\circ c}\), and
+\(d_Z=r_{\rm in}=1\). This bounds the pairing with the
+factor \(N_g\) between the two unaveraged tests by
+\(\exp(B_\ell\log\ell)\) at \(\iota\).
 
 Apply \eqref{eq:rank-one-depth-test} at \(\iota\) and at
 \(\iota\circ c\), and apply this pairing bound to the two resulting

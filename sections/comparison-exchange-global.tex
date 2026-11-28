@@ -14,19 +14,18 @@ Suppose the tame support \(S\) is nonempty. For rapid \(v\),
 \end{lemma}
 
 \begin{proof}
-At a selected split pair, the square-block average used in
-Section~\ref{sec:exchange-fourier-determination} is the integral
-of \(\Phi(D)\chi_N(\det D)\) on the full general linear
-group, with \(N=\dim Z\). Left and right translation of
-\(D\) by \(a\) both multiply this average by
-\(\chi_N(\det a)^{-1}\). The two linear actions in the
-Weil representation have the same determinant and
-multiplier. At the split receiver this multiplier is
-\((a_Z^{\rm bc}\upsilon^{-N})(\det a)|\det a|_w^{-N/2}\),
-which is \(\chi_N(\det a)^{-1}\) on that factor. Thus the source translation
-has the same effect as the inverse receiver translation,
-which disappears under the receiver integral. This proves
-right invariance under the whole split group.
+Fix a selected split pair and put \(N=\dim Z\).
+The split Weil actions of \(a\in\mathrm{GL}_N(E_w)\) on the
+source and receiver send the square test \(\Phi(D)\) to
+\(\chi_N(\det a)\Phi(Da)\) and
+\(\chi_N(\det a)^{-1}\Phi(a^{-1}D)\), respectively, with
+\(\chi_N\) as in Section~\ref{sec:exchange-fourier-determination}.
+On invertible matrices, invariance under the receiver
+action identifies the period with a multiple of
+\(\int_{\mathrm{GL}_N(E_w)}\Phi(D)\chi_N(\det D)\,d^\times D\)
+by uniqueness of left Haar measure. In this integral
+\(D\mapsto Da\) cancels the source multiplier, giving
+right invariance under the split source group.
 
 Let \(w\) be one selected split place of \(E^+\).
 The group \(\mathrm{SU}(Z)\) is simply connected and
@@ -91,14 +90,13 @@ by \(U_0^-\). Take the top source
 \(\widetilde W=\mathbb H^b\oplus Y\) and the top large
 receiver \(U_0^-\oplus Y\). The difference of the large
 and source half-ranks here is \(\dim Y/2\).
-The small real datum at the top is constructed in the
-opposite mixed model by taking a compactly supported
-nonnegative smooth factor of integral one in the
-coordinates of the planes to be removed, times the
-prescribed lower vector. The opposite slice at zero is
-exactly that vector by the same normalized Gaussian
-integral as in Section~\ref{sec:exchange-top}.
-Use this top datum as \(v\) there, together with \(v_1\).
+Extend the prescribed small datum to \((Y,U_0^-)\) by
+tensoring with smooth compactly supported functions of
+integral one in the Fourier-dual coordinates removed by
+the opposite zero slices. Use this extension as \(v\),
+with \(v_1\), in Section~\ref{sec:exchange-top}. The
+construction adds the \(b\) further planes and has
+normalized opposite slice \(v\).
 The signs and ranks of the top large receiver exceed those
 of \(V_0\) by those of a hyperbolic sum. In fact if \(a\)
 planes are removed from the top source, then
@@ -154,15 +152,18 @@ Lemma~\ref{lem:exchange-equal-rank-constant}.
 Weighted Gaussian bounds as in the top unfolding justify
 this integration.
 
-For a full-rank index of any other real signature there
-is a positive line in the frame at some real place.
-Move its unit vector into the fixed positive subspace
-by a unitary change of coordinates in the orbital
-integral. Among the \(2k+q+1\) negative coordinates
-of \(J^-\oplus Y\), its frame uses at most \(2k-1\)
-negative directions. For each coherent oscillator
-vector, also take the negative projections of the
-\(q+1\) negative source coordinates of \(Y\).
+A full-rank frame \(D\) of any other real signature has a
+positive line at some real place. At an orbit representative
+\(h\) its stabilizer integral \(T_h\) is invariant under
+\(U((h^{-1}D)^\perp)\), by right translation in the quotient.
+Choose a real receiver isometry \(s\) putting a line of
+\(s^{-1}h^{-1}D\) in the fixed positive subspace. In
+\(T_h(v)=T_{hs}(\omega(1,s^{-1})v)\) expand the translated
+vector into coherent vectors. The projection of the aligned
+frame onto the \(2k+q+1\) negative coordinates has rank at
+most \(2k-1\). For each coherent vector take
+also the negative projections of the \(q+1\) negative
+source coordinates of \(Y\).
 Their span together with the frame projections has
 dimension at most \(2k+q\). Choose a unit negative
 line perpendicular to this span. Rotation on that line

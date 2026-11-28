@@ -272,11 +272,12 @@ It is trivial on the decomposition groups at \(v\mid\ell\).
 For a choice of tame generators \(\tau_v\) at \(v\in Q_\iota\),
 \(\sum_{v\in Q_\iota}v_\ell(\psi_j(\tau_v)-1)\le c_\ell\).
 
-For each \(i,j\) there are a cyclotomically trivial
+For each \(i\) there are a cyclotomically trivial
 \(\gamma_i\in G_E\) and a scalar \(s_i\in\overline{\Q}_\ell\).
-Over every sufficiently large finite coefficient ring \(O\)
-there is a lattice \(T_i\) in \(R_i\) on which \(\psi_j R_i(\gamma_i)\)
-acts by \(s_i\), with \(s_i-1\in O^\times\).
+Over any sufficiently large finite coefficient ring \(O\), there
+is a lattice \(T_i\) in \(R_i\) on which each
+\(\psi_j(\gamma_i)R_i(\gamma_i)\) acts by \(s_i\), with
+\(s_i-1\in O^\times\).
 Write \(Z^1_{\rm strict}\) for the cocycles on the twisted
 \(T_i/\ell^M T_i\) that are unramified off
 \(\ell g Q_\iota\overline{Q_\iota}\), obey the crystalline
@@ -315,11 +316,11 @@ cocycles above \(\ell\). Coboundaries satisfy \(L_i\).
 For \(a\mid\ell^M\), let \(C_{i,v}(O/a)\) be the local
 cocycle module at \(v\in S\) with these conditions,
 taking a choice of decomposition group of least length.
-A scalar pair \(\rho_i(\gamma_i')=\alpha_i1\),
-\(\rho_i((\gamma_i')^{-c})=\alpha_i'1\) gives
-the scalar difference
+For the scalar Frobenius power \(\gamma_i'\) chosen below,
+write \(\rho_i(\gamma_i')=\alpha_i1\) and
+\(\rho_i((\gamma_i')^{-c})=\alpha_i'1\), and put
 \(d_i=\alpha_i-\epsilon((\gamma_i')^c)\alpha_i'\).
-The inequality for these local conditions is
+Then for every \(a\mid\ell^M\),
 \[
  \sum_{v\in S}\length_O C_{i,v}(O/a)
  +n_i\operatorname{ord}_O(d_i)
@@ -411,7 +412,8 @@ has dimension \(n_i\) plus the number of negative Hodge--Tate
 jumps over the embeddings at that place. The dimension of the
 finite condition on cohomology is
 \(\dim(D_{\mathrm{dR}}/F^0)+\dim H^0\), and the dimension of
-coboundaries is \(n_i-\dim H^0\) \cite[Proposition 3.8]{BlochKato}.
+coboundaries is \(n_i-\dim H^0\)
+\cite[Corollary~3.8.4]{BlochKato}.
 The integral finite-cocycle lattice is saturated, as in
 Section~\ref{sec:denominators}, so its image modulo \(a\) has
 length bounded by this rank times \(\length_O(O/a)\).
@@ -588,15 +590,15 @@ This proves the count under the stated symmetry.
 
 \paragraph{Split tests.}
 Put \(B=S\cup J\cup\bar J\), and let \(C_v\) be
-the module of local restrictions of global cocycles
-with the old relations \(L_i\) and ties at \(J\),
-before the condition at \(\gamma_i\).
-Each \(C_v\) contains the local coboundaries. At
-\(v\in S\) take the decomposition group of least
-length for \(C_{i,v}\), so \(C_v\subseteq C_{i,v}\).
-At \(B\setminus S\)
-take the groups at the chosen tame and Frobenius
-elements or their conjugates. The value at Frobenius
+the full module of allowed local cocycles, before
+imposing the global normalization at \(\gamma_i\).
+At \(v\in S\) use \(C_{i,v}\) on the decomposition
+group of least length. At \(B\setminus S\) impose
+the old ties on the chosen inertia and Frobenius
+generators or their conjugates. These local modules
+contain the coboundaries: on an old auxiliary pair
+the coefficient action is unramified, and a nonzero
+slope requires trivial Frobenius action. The Frobenius value
 determines the tame value by the tie, and wild inertia
 has zero value. Hence \(|C_v|\le |A|\) at these
 latter places.
@@ -700,7 +702,13 @@ Write \(A^*=\operatorname{Hom}(A,\mu_m)\) with its
 dual Galois action. The Selmer conditions for \(Y_D\)
 in cohomology are the images of \(C_v\) at \(v\in B\),
 the full \(H^1\) at the test primes, and the unramified
-conditions elsewhere. A class for the dual conditions
+conditions elsewhere. At a finite place outside \(B\cup D\)
+the unramified subgroups annihilate one another, since their
+cup factors through the residue-field Galois group of
+cohomological dimension one. Each has the order of its
+invariant group by the kernel and cokernel of Frobenius minus
+one. The local Euler characteristic and Tate duality then
+make them exact annihilators. A class for the dual conditions
 is unramified away from \(B\) and vanishes locally at
 the test primes. Its restriction to \(K\) has Kummer
 coordinates of orders dividing \(m\). Those coordinates
@@ -788,20 +796,20 @@ The exact kernel of \(T\) on the relaxed module \(Y\) is
 the old strict module, by tame inertia detection at the
 two places. A generic slope makes the kernel of \(T-uF\)
 have length bounded by that of
-\(\ker T\cap F^{-1}(TY)\). One can use the same slope at
-\(a\) and \(\varpi a\). In each quotient at most \(2n_i\)
-residue classes of the inverse slope are excluded by the
-characteristic polynomial of the induced pencil on the
-paired evaluation space. To obtain this polynomial,
-take the sum of the kernels of \(sT-F\), lift its
-\(T\)-image to a free submodule of \(O^{2n_i}\), and lift
-the \(F\)-map of this sum to that submodule. If \(s\) is
-off the roots of the reduced characteristic polynomial,
-\(s\) minus the lifted endomorphism is invertible.
-Surjectivity onto the \(T\)-image bounds the length
-of the kernel of \(sT-F\) on the sum by the length
-of the kernel of \(T\). Excluding zero as
-well leaves a residue by the size of the residue field.
+\(\ker T\cap F^{-1}(TY)\). The same slope works at \(a\)
+and \(\varpi a\), since each quotient excludes at most
+\(2n_i\) residues of the inverse slope. Indeed, let
+\(K=\sum_{s\in O}\ker(sT-F)\), so \(F(K)\subset T(K)\).
+Present \(T(K)\) as a quotient of a free \(O\)-module of rank
+at most \(2n_i\). Lift the images of a basis to \(K\), then
+lift their \(F\)-values back to the free module to define an
+endomorphism. If the residue of \(s\) avoids its characteristic
+roots, subtracting the endomorphism from \(sI\) gives an
+invertible map, so \(sT-F\) maps \(K\) onto \(T(K)\).
+Its kernel on \(Y\) lies in \(K\) and hence has the same length
+as \(\ker(T|_K)\subset\ker T\cap F^{-1}(TY)\).
+The residue field is large enough to avoid the excluded residues
+and zero.
 On all other rows give the added prime zero slope. The
 sum of lengths at \(\varpi a\) decreases by at least one,
 and none of the bounds at \(a\) increases. This
@@ -1197,8 +1205,8 @@ multiplicities \(2-j,j\) and satisfy
 receiver coset \(B_U^{\mathsf t}\) on \(1_{\OO_w^{2\times2}}\)
 tests \((B_U^{\mathsf t})^{-1}Y\) for integrality, with
 multiplier \(a_w^j\). This is equivalent to \(Y\) integral
-and \(U\subset\ker(\bar Y^{\mathsf t})\). Thus the Hecke
-polynomial at \(X\) names, on integral matrices,
+and \(U\subset\ker(\bar Y^{\mathsf t})\). Thus on this test
+the Hecke polynomial at \(X\) acts by the multiplier
 \[
  \sum_{U\subset\ker(\bar Y^{\mathsf t})}
        (-Xa_w)^{\dim U}q^{\dim U(\dim U-1)/2}
@@ -1707,11 +1715,21 @@ character multiplies \(G(x)\) by a value of the multiplicative
 character, and this factor cancels in \(J(x)\).
 Consequently \(gJ(x)=J(b_g x)\), where \(b_g\) is the
 cyclotomic value modulo \(p-1\).
-By the Davenport--Hasse product identity,
-\(\sum_{u\bmod q}J(x+u/q)-J(qx)\) is torsion for \(q\in Q\)
-\cite{DavenportHasseGauss}. The factor independent of \(x\)
-cancels between the terms at \(x\) and \(-x\), and
-multiplication by \(a\) permutes the shifts by \(q\)-th roots.
+For \(q\in Q\), the element \(\sum_{u\bmod q}J(x+u/q)-J(qx)\)
+is torsion. Indeed,
+\(\sum_{u\bmod q}\{x+u/q\}=\{qx\}+(q-1)/2\).
+Since \(q\nmid a\), multiplication by \(a\) permutes
+the shifts. The four contributions \((q-1)/2\), with
+coefficients \(a,-1,-a,1\), cancel in the valuation at
+the chosen place above \(p\). The same computation holds
+at its conjugates by \(gJ(x)=J(b_gx)\), and all other
+valuations are zero. The element is thus a unit.
+Its complex conjugates all have modulus one in multiplicative
+notation, since \(G(x)\) and \(G(-x)\) have the same modulus,
+including at the trivial character. All its powers have
+bounded degree and bounded monic integral polynomial
+coefficients. There are only finitely many such roots,
+which proves torsion.
 At a place above \(q\), \(J(x+u/q)\) has the same reduction
 as \(J(x)\). The extra character values of order \(q\)
 reduce to one in the finite Gauss sum.

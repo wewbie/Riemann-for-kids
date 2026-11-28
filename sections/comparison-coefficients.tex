@@ -215,10 +215,10 @@ frame and \(p_s(Y)=1_{\{Y\ {\rm integral}\}}\chi^{-1}(\det sY)\).
 Let \(L=D\) on these halves and choose the dual coordinate
 row \(s'\) with \(s'L=1\) and \(s'K=0\), where \(sK=1\).
 Both \(s,s'\) and the frames \(K,L\) are integral.
-For the difference of the two theta integrals at a proposed
-scalar, finite right translation by \(a\in\mathrm{GL}(X)(E_w)\)
-replaces the column function by \(Y\mapsto\Psi(aY)\), up
-to the common determinant scalar. For nonintegral \(a\),
+For the paired integrals, right translation by
+\(a^{-1}\in\mathrm{GL}(X)(E_w)\) replaces the column datum by
+\(Y\mapsto\Psi(aY)\), up to a common determinant scalar.
+For nonintegral \(a\),
 use the full local character
 \[
  \chi_N(t)=\prod_{w\in S}\nu_w^{\rm bc}(t_w)|t_w|_w^{N/2},
@@ -253,11 +253,10 @@ selected local fields and the associated conjugate components.
 The bordered coefficient for any adapted additional plane
 has the radical invariance of
 Lemma~\ref{lem:exchange-fourier-determination} for the
-standard column. At a point \(Y_0\) fixing \(D\) at
-the selected pairs, a rank-one left translation is, by
-the finite covariance, the substitution \(Y\mapsto
-Y+U aY\) in the column function, with \(U=Y_0^{-1}u\),
-\(sU=0\), \(aU=0\). The translations
+standard column. At a point \(Y_0\) fixing \(D\) at the
+selected pairs, the rank-one left translations act on the
+datum by \(Y\mapsto Y+UaY\), with \(U=Y_0^{-1}u\),
+\(sU=0\) and \(aU=0\). The translations
 \(Y\mapsto Y+U z sY\) already preserve the bordered
 coefficient on every datum: they are the first-row
 central translations for \((u\ D)\), and their trace
@@ -280,8 +279,8 @@ the original \(D\)-frame fixed at \(S\), set
 \[
         p_z(Y)=p_s(Y+Lz sY).
 \]
-Central covariance reads
-\(\Lambda(p_z)=\psi_0(\tr(Cz))\Lambda(p_0)\), with
+Use the inverse central translation at \(z\).
+Then \(\Lambda(p_z)=\psi_0(\tr(Cz))\Lambda(p_0)\), where
 \(C=\delta^{-1}T\) on the chosen halves. In particular,
 if \(\Lambda(p_0)\ne0\), then \(C\) is integral there:
 \(p_z=p_0\) for integral \(z\).
@@ -292,14 +291,14 @@ sum at the reduction of \(C\) times \(\Lambda(p_0)\).
 Thus only coefficients with \(C\) unimodular at every
 chosen place can contribute.
 
-The function \(Y\mapsto P(-\varpi^{-1}Y)\) is an
-integer-valued nonnegative multiple of \(p_{s'}(Y)\)
-at each \(Y\). To verify this write \(A=-\varpi^{-1}sY\).
-A summand can be nonzero only if \(A\) is an integral
-unit matrix and \(Y-L\widetilde r A\) belongs to
-\(\varpi M_{\dim(X),b}(O)\). It follows that \(Y\) is
-integral and \(s'Y\equiv rA\), so the product of the two
-characters is \(\chi^{-1}(\det s'Y)\).
+At each selected half write \(A=-\varpi^{-1}sY\).
+A nonzero term of \(P(-\varpi^{-1}Y)\) requires \(A\)
+invertible over \(\OO_w\) and
+\(Y-L\widetilde r A\in\varpi M_{\dim(X),b}(\OO_w)\).
+Then \(Y\) is integral and \(s'Y\equiv rA\) determines the
+unique residue \(r\). The product of its two characters is
+\(\chi^{-1}(\det s'Y)\). Thus \(P(-\varpi^{-1}Y)\) is
+\(p_{s'}(Y)\) times the indicator of this support.
 At \(Y=L-\varpi K\) the term \(r=1\) occurs. The
 proof of Lemma~\ref{lem:exchange-column-tests}, with
 \(s'\) in place of \(s\), also spans the primitive

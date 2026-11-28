@@ -1,8 +1,9 @@
 \subsection{The exchange above the given spaces}
 \label{sec:exchange-top}
 
-Let an adapted splitting of \(X\) have middle space \(W_1\)
-of even rank \(n=2j\) and isotropic columns of rank \(b\).
+Take an adapted splitting of \(X\) with isotropic columns
+of rank \(b\) and middle space \(W_1\) of rank \(n=2j\).
+Suppose \(W_1\) admits an adapted hyperbolic plane.
 The large receiver is \(T=V'\oplus W_1\) and the small
 receiver is \(V'\) of rank \(b\). Let \(e=\binom{1_b}{0}\).
 The two standard real Gram matrices of the blocks are
@@ -75,11 +76,12 @@ by right invariance in its subgroup variables.
 Write \(G=U(T)(\A)\), \(L=U(V')(\A)\), \(H=U(W_1)(\A)\),
 \(P=L\times H\subset G\), and \(S_0=U(W_1)(F)\subset H\).
 On the upper parabolic of \(X\) write the argument as
-\(n(c,Z)m(q,g)\). Fourier averaging on the full matrix
-quotient uses probability measure, with the matrix \(M\)
-acting by the radical coordinate \(-2j_E M\).
-The half-trace character of a mixed term at the rational
-frame \(D\) becomes \(\psi(-\tr(j_E D^*J_T D\,M))\).
+\(n(c,Z)m(q,g)\). Average in the full matrix variable \(M\)
+with probability Haar, using the self-adjoint radical
+coordinate \(-j_E(M-M^*)\). For \(G_D=D^*J_TD\), the
+half-trace character is \(\psi(-\tr(j_E G_D M))\), since
+\(\tr(j_E G_D M^*)\) and \(-\tr(j_E G_D M)\) have the
+same trace to \(E^+\).
 Thus the \(j_ET_0\)-coefficient retains exactly
 \(D^*J_TD=T_0\). For \(T_0=J_{V'}\), Witt extension makes
 the frames one rational orbit. Its representative is \(e\)
@@ -111,10 +113,11 @@ orthonormal frame. Move it to \(e\) by integral Witt
 extension. The resulting element fixes \(e\), hence lies
 in the \(H_f\) block. Thus \(k_f\in P_fK_{0,G}\).
 There we can choose \(k_f\) in \(K_{0,G}\), which fixes
-the standard row datum under the large Weil action:
-the factor \(\chi^{-1}(\det k_f)\) from the determinant
-test cancels the Weil character at the selected halves,
-and off them the vacuum is fixed. The remaining common
+the standard row datum under the large Weil action. At
+the selected halves the substitution \(D\mapsto k_f^{-1}D\)
+contributes \(\chi(\det k_f)\), which cancels the Weil
+multiplier \(\chi(\det k_f)^{-1}\). Elsewhere the vacuum
+is fixed. The remaining common
 finite condition is that \(x=y_f^{-1}Y_f\) be integral,
 followed by the same residual oscillator test. Since
 \(xk_0\) is integral unitary, \(x\) is an integral unit.
@@ -194,14 +197,32 @@ Applying it to the real coordinates sends the minimum
 to at least \(\min(2/H_{\min},1/2)\). These bounded group
 elements and their inverses lie in a fixed compact set.
 After \(O(1+\log H_{\min})\) applications the compact case is
-reached. The oscillator operators are uniformly bounded
-on compact sets, by strong continuity and uniform
-boundedness. Hence for a fixed source point the finite
-sums \(F_h\) of mixed terms with coefficients of modulus
-at most one have operator norm \(O(H_{\min}^A)\) for some \(A\).
+reached. Weil covariance replaces the Gaussian window by
+its inverse translate and makes a symplectic change of
+variables of Jacobian one. Gaussian reconstruction bounds
+the new coefficient \(L^1\) norm by the original norm times
+the norm of the vacuum coefficient with the new window.
+Schwartz continuity bounds this last factor on the compact
+set. Iteration gives operator norm \(O(H_{\min}^A)\) for
+every finite mixed sum \(F_h\) with coefficients of modulus
+at most one.
 Rational changes of the receiving point merely reindex
 the mixed sums.
 
 For \(H_{\min}>2\), take a nonzero rational isotropic column \(d\) of the moved lattice whose real length is at most \(2/H_{\min}\). Fix the rational matrix \(C=(K,I)\) of the isotropic and middle columns of the adapted source splitting. The Heisenberg translations by the rational matrices \(d z C^*J_X\) (\(z\in E^{b+n}\) a row) fix every mixed evaluation: the mixed coordinate does not move because \(C^*J_XK=0\), the central phase is trivial on rational arguments, and the surviving Heisenberg translation is rational for the reduced theta distribution. This remains true for their linear combination. The translations commute through an additive subgroup because \(d\) is isotropic. After pulling back by the two adelic unitary points, average over the compact additive quotient in \(z\). The resulting functional is invariant under all \(z\). At a selected split place, the conjugate-half Heisenberg translation multiplies the finite test by the additive character paired with \(d_f'^* D C_f'\), where primes denote the pulled-back frames. This row is nonzero on the compact support: \(d_f'\ne0\) there and \(D C_f'\) is onto. Indeed it is onto for \(C\) by the nonzero determinant condition of the standard test, and the parabolic changes \(C\) by an invertible matrix. Compactness now gives one compact additive dual subgroup whose average kills the test. The quotient average therefore gives zero under \(F_h\).
 
 Represent the additive quotient by a fixed compact set, and multiply it by a fixed rational integer clearing the denominators of the finite shifts. This multiplication preserves Haar probability on the quotient. The finite shifts act trivially on the finite test, since \(d_f'\) is in the integral lattice and one can use its fixed translation stabilizer. The real shifts are \(O(H_{\min}^{-1})\). Subtract this average from the identity repeatedly. Its \(N\)-fold difference, tested by \(F_h\), has the same value as \(F_h\) on the original vector. In the Gaussian coefficient norm its real vector has norm \(O(H_{\min}^{-N})\) times a weighted coefficient moment of fixed order: a derivative of a vacuum translate in a Heisenberg direction has norm bounded by the direction length times a fixed polynomial in the translation, and the \(N\) derivatives are integrated using the Gaussian coefficient reconstruction. This bounds \(F_h\) by \(O(H_{\min}^{A-N})\), uniformly in the finite summation set and phases. Take \(N>A\), and optimize the phases over finite subsets. The sum of absolute values is bounded on the finite-volume integration quotient. This proves the required absolute integrability.
+
+For a general source point, use the full theta distribution,
+which is fixed by rational Heisenberg translations in \(dz\)
+with \(z\) on the whole source. At a selected split place
+the finite matrices remain surjective after the source
+coordinate change, using the transposed columns on the
+opposite half for the small period. Hence contraction with
+\(d_f'\ne0\) again kills the additive average. The same
+difference estimate bounds the period integrand by a fixed
+rapid seminorm on compact sets of source points, where the
+source action has bounded real seminorms and a common
+finite denominator. Finite quotient volume gives continuity
+and justifies averaging over the compact radical quotient
+in Section~\ref{sec:exchange-one-plane}.

@@ -169,16 +169,17 @@ Let \(S_f\) contain all finite places over \(g\) and put
 \(\mathcal P=\C^\Phi\times\prod_{w\in S_f}E_w\), with finite
 integer volume one. Write \(z_{S_f}\) extended by zero and use
 \(\eta(z)=\prod_v e^{z_v-\overline{z_v}}\psi_f(-z_{S_f}/\varpi)\).
-Let \(A_f\) be a finite set of nonzero \(S_f\)-units and
-\(h_i(p,t)\) denote a head \(p\in A_f^i\) followed by \(t\) and
-then ones, truncated at \(n+1\) entries. Multiply entry \(a\) at
+Let \(i_{\max}\) be the last pivot index and \(A_f\) a finite set
+of nonzero \(S_f\)-units. For \(0\le i\le i_{\max}\), form \(h_i(p,t)\)
+by adjoining \(t\) to \(p\in A_f^i\) and padding with ones to
+length \(i_{\max}+1\). Multiply entry \(a\) at
 infinity by \(l_{v,a}>0\), retaining the finite coordinates.
 Write \(c_i=v_E/\prod_v l_{v,i}^2\).
 
 Let \(J_i\) be kernels obtained from \(J_{i+1}\) by integrating
 the common entry \(i\), with arbitrary values on the null
 sets where a coordinate is zero. Suppose the continuous top
-kernel \(J_{n+1}\) is positive semidefinite on each common last
+kernel \(J_{i_{\max}+1}\) is positive semidefinite on each common last
 entry. Thus at step \(i\) the sum over pairs of heads on a
 common entry is nonnegative and, at unit sample points, lower
 semicontinuous by Fatou's lemma applied to the integrated top
@@ -191,7 +192,7 @@ frequencies the integrals converge and satisfy
 \]
 Here \([i\leftarrow z]\) replaces entry \(i\) and the head weights
 \(\Lambda_i\) and majorant \(\beta\) are nonnegative. Also assume
-for distinct \(t,u\in A_f\) at \(i<n\) that
+for distinct \(t,u\in A_f\) at \(i<i_{\max}\) that
 \[
  |J_{i+1}(h_i(p,t),h_i(q,u))|
  \le \varepsilon_0\Lambda_{i+1}(h_i(p,t))\Lambda_{i+1}(h_i(q,u)).
@@ -272,14 +273,15 @@ for complex \(c_v\ne0\) and real \(x_v\), then
    \frac{I(y)^{K/2}}{D(y)^6}
                \prod_{v\in\Phi}\ell_K\bigl(|c_v v(y)|^{-1}\bigr)
  \le (b\operatorname{rd}_E)^{3f}
-            \prod_{v\in\Phi}|x_v|^K(bB_0^2)^3 .
+            \prod_{v\in\Phi}\bigl(|x_v|^K(bB_0^2)^3\bigr) .
 \end{equation}
 Indeed \(I(y)^{1/2}\le\prod_v |v(y)|\) since \(y\) is
 integral off \(S_f\). Also for \(u\ge0\),
 \(\min(1,B_0/u)^6\le(2B_0^2/(1+u^2))^3\), with the left
 side interpreted as \(1\) at \(u=0\). Hence each summand
 is at most \(\mathcal H(y)^{-3}(2B_0^2)^{3f}\prod_v|x_v|^K\).
-Use the height sum and \(b\ge\max(200f,2)\) to conclude.
+Summing the height bound and using \(400f\le b^2\) gives
+\eqref{eq:weighted-frequency}.
 
 \subsection{The measure of the unipotent quotient}
 \label{app:unipotent-measure}
@@ -649,8 +651,8 @@ of the two comparison vectors is
 \(\prod_v|v(\Delta_\gamma)|/d_\gamma\).
 Determinant Cauchy--Schwarz yields
 \(\delta_A\ge d_\gamma/\prod_v|v(\Delta_\gamma)|\).
-When \(i=0,\ j=\varrho+1\), this bound gains the marked
-norm product \(X_0\), as follows.
+For \(i=0,\ j=\varrho+1\), finite character agreement gives an
+additional factor \(X_0\), the product of the marked norms.
 
 At a marked residue factor \(w\), denote the reduction
 of the finite position by \(k_w\). The two covectors
@@ -674,11 +676,10 @@ They intertwine \(k_w\) because \(Fx=k_wFy\).
 The simple-root sums of the two transformations
 are the evaluations at the vectors with their frame
 coefficients shifted one step towards the last coordinate.
-Thus agreement of the characters for all \(r\) gives
-\(m(Fx^+-k_wFy^+)=0\), by the perfect additive pairing
-on the residue field. The shifted difference lies
-in the two annihilated prefixes. Subtracting prefix
-terms gives a new relation whose coordinate \(a+1\)
+The perfect additive pairing on the residue field and finite
+character agreement for all \(r\) give \(m(Fx^+-k_wFy^+)=0\).
+The shifted difference lies in the sum of the two annihilated prefix
+spans. Subtracting the prefix terms gives a new relation whose coordinate \(a+1\)
 on the left is \(x_a\). It too must vanish by induction.
 There can therefore be no common nonzero frame vector.
 This contradicts the marking. The argument at a
@@ -1050,10 +1051,13 @@ Dropping all relations between them bounds the head sum
 \(H_i\) by a product of \(i\) frequency sums of exponent
 \(K_h\). Use \eqref{eq:weighted-frequency} with
 \(x_v=L_{v,j}^{-1}\) and \(B_0=\max_v L_{v,j}^{-1}\).
-On the integral \(P_j\) the denominator index is one,
-and \(B_0\le N^i\le b^{30mi}\). Thus
-\(H_i^2\le b^{O(fn^9)}\), so \(c_i\ge1\) allows a
-common \(\Gamma=b^{O(fn^9)}\) in \eqref{eq:iterated-poisson}.
+Since \(P_j\) is integral, its denominator index is one.
+In each sum \(B_0\le N^i\le b^{30mi}\) gives \(B_0^{6f}\le b^{180fmi}\).
+The remaining factors, including \(\prod_v L_{v,j}^{-K_h}\),
+are bounded by \(b^{O(fmiK_h+f)}\). As \(i<n=m/2\) and \(K_h=n^6\),
+the squared product over \(j<i\) gives \(H_i^2\le b^{O(fn^9)}\).
+Since \(c_i\ge1\), take \(\Gamma=b^{O(fn^9)}\) in
+\eqref{eq:iterated-poisson}.
 
 For the discrete-series degree
 \(d_v=\prod_{a<b}|\lambda_v(a)-\lambda_v(b)|

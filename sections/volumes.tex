@@ -333,7 +333,7 @@ in the two weighted sums.
 These sums therefore give the operator identity
 \[
  w_n a_{i+1,n}d_{i,n}
-   =\frac{k'_{i,n}}{c_{i,n}},
+   =\frac{k'_{i,n}}{c_{i,n}}\,
                  w_{n+2}d_{i,n+1}a_{i,n+1}.
 \]
 
@@ -408,9 +408,9 @@ the unitary determinant phase \(\epsilon\) of the edge.
 Thus
 \[
  k''_{i,n}=
- \overline{\rho_{mathrm s}}\rho_{mathrm l}\epsilon
-       \frac{k_{mathrm e}}{c_{mathrm e}}\,
-       f_G\frac{f_{mathrm s}}{f_{mathrm l}} .
+ \overline{\rho_{\mathrm s}}\rho_{\mathrm l}\epsilon
+       \frac{k_{\mathrm e}}{c_{\mathrm e}}\,
+       f_G\frac{f_{\mathrm s}}{f_{\mathrm l}} .
 \]
 In its squared modulus the finite exponent of \(|R|\)
 is \(-t(2s+t)-s(s+t)+(s+t)(s+2t)=t^2\).
@@ -444,17 +444,123 @@ The comparison of the chain with the single lifts is
  \operatorname{ht}\bigl(|c(\vartheta_\iota)/c(1)|^{-2}\bigr)
      \le 2m^2t\,x^{999}.
 \end{equation}
-In the triangle of lifts, take \(a_{i,n}\) to be the ascending
-arrow in row \(i\) after \(n\) steps, \(d_{i,n}\) the crossing
-descent from its target into row \(i+1\), \(w_n\) the residue
-order used to weight step \(n\), and \(j_i\) the opposite-space
-isometry on the initial forms in row \(i\). If \(U_{i,n}\)
-denotes the first \(n\) weighted lifts applied to \(j_i\), the
-first-arrow Gram formula is
+Let \(U_{i,n}\) be the composite of the first \(n\) arrows in
+row \(i\), starting with the opposite-space isometry \(j_i\) and
+multiplying the arrow at depth \(q\) by \(w_q\).
+At depth zero \(j_i\) identifies the full space of the initial real
+type with its counterpart in row \(i\). Set \(L_i=a_{i,0}j_i\).
+For \(x\in W\) we show \(d_{i,0}L_i x\in j_{i+1}W\).
+
+Put \(v=j_{i+1}^{-1}d_{i,0}L_i x\). The first-arrow adjunction of
+Section~\ref{sec:weighted-triangle} gives
 \[
- w_0\langle a_{i,0}j_i x,a_{i,0}j_i y\rangle=\langle x,S_i y\rangle.
+ \langle v,y\rangle=\langle L_i x,L_i y\rangle
 \]
-Thus \(d_{i,0}a_{i,0}j_i x=j_{i+1}S_i x/w_0\).
+for every form \(y\) of the initial real type at any finite level.
+The identification preserves Petersson measure, and pulling back
+the conjugated residue datum and real scalar gives the kernel of
+\(d_{i,0}\). We may interchange the two quotient integrals for the
+unweighted kernel because the projected forms are rapidly decreasing
+and the kernel has the polynomial bound on Siegel sets of
+Section~\ref{sec:seesaw-projections}.
+
+Write \(K=K(g)\) for the original principal level. At a selected
+finite place, extend the reduction of \(k\in K\) by the identity on
+the complementary \(t\) coordinates to obtain \(\widetilde k\).
+The inclusion \(I\) is fixed by \(X\mapsto\widetilde k Xk^{-1}\)
+since \(\widetilde k I=Ik\). Off the selected places the source
+compact group preserves the vacuum line. Thus \(L_iR(k)y\) is a
+receiver right translate of \(L_i y\) times a unitary scalar independent
+of \(y\). Since \(R(k)x=x\), Petersson invariance gives
+\[
+ \langle v,R(k)y\rangle
+   =\langle L_iR(k)x,L_iR(k)y\rangle
+   =\langle L_i x,L_i y\rangle
+   =\langle v,y\rangle .
+\]
+Hence \(v\) is fixed by \(K\).
+
+Put \(R=\OO_E/(\mathcal M Q(\vartheta))\), with \(\mathcal M\) the
+product of the marked primes. The left inverse of the inclusion
+forces the supporting translating matrices at these places to be
+integral and congruent to the identity. The inclusion residue class
+has mass \(|R|^{-r(r+t)}\) and the congruence group mass \(w_0^{-1}\).
+The graph calculation \eqref{eq:rallis-comparison-doubling}, with
+the opposite signs transported by \(j_i\), gives on the full \(K\)-fixed
+space
+\[
+ w_0\langle L_i x,L_i y\rangle
+ = C_i |R|^{-r(r+t)}
+   \sum_{\gamma}\rho_{i,\vartheta}(\gamma)
+                    \langle x,R(\gamma)y\rangle ,
+ \qquad x,y\in V.
+\]
+The sum runs over cosets of the subgroup integral off the marked
+and twist places and their conjugates, with representatives equal
+to the identity there. The coefficient \(\rho_{i,\vartheta}(\gamma)\)
+is the product of the remaining vacuum coefficients. The constant
+\(C_i>0\) is independent of \(\vartheta\) and includes the receiver
+quotient volume and the real integral. The latter is positive by
+the compact averaging and Cartan calculation of
+Section~\ref{sec:comparison-rallis} for the receiver's signature.
+
+The first receiver may be noncompact. Its Witt index is at most
+\((r+t)/2\), so its rank minus that index exceeds \(r\).
+The doubled source is in the convergent Siegel--Weil range
+\(r+t>2r\) \cite[Theorem~2.1(1)]{LiuArithmeticTheta}.
+Fix finite source representatives at level \(K\). With fixed finite
+support and invariance subgroup, map a Schwartz vector in the doubled
+Schr\"odinger model to its rational theta summands on a measurable
+section of the receiver quotient. This map has values in
+\(L^1(\ell^1)\) by \cite[\S51, Proposition~8]{WeilSiegel}, using the
+nonnegative Schwartz majorant in
+Corollary~\ref{lem:comparison-rallis-real-convolution}. The graph is
+closed because convergence in \(L^1(\ell^1)\) gives an almost-everywhere
+convergent subsequence and Schwartz convergence gives pointwise
+convergence of every summand. The closed graph theorem bounds the
+absolute integral by a Schwartz seminorm whose growth under source
+translation is polynomial. Rapid decrease of the two source forms
+absorbs this growth. The unfolding majorant of
+\eqref{eq:rallis-comparison-doubling} applies, and the inclusion datum
+excludes nongraph terms. Partitioning into the stated cosets yields
+the absolutely convergent series.
+
+For injectivity, the mixed tests at finite sets away from the modulus
+retain the integrand on the integral subgroup and vanish outside it.
+If \(L_i x=0\), all such mixed pairings vanish. By absolute
+integrability, exhausting the places leaves the integral on the
+subgroup integral at all of them. The selected finite coefficient
+contributes the stated nonzero mass since \(x\) is fixed by \(K\).
+Schur orthogonality at infinity gives a strictly positive multiple
+of \(\|x\|^2_{\mathrm{Pet}}\), so \(x=0\).
+
+For the compression of \(R(\gamma)\) to \(V\), put
+\(H_\gamma=K\cap\gamma K\gamma^{-1}\). On \(K\)-fixed vectors
+the operator
+\[
+ T_\gamma=\frac1{[K:H_\gamma]}
+     \sum_{k\in K/H_\gamma}R(k\gamma k^{-1})
+\]
+is the probability average of \(R(k\gamma)\) over \(K\). Replacing
+\(k\) by \(kh\), \(h\in H_\gamma\), leaves the summands unchanged on
+\(K\)-fixed vectors. The average lands in \(V\) and has the original
+matrix coefficient there. It commutes with \(e_0\) since \(\gamma\)
+is the identity at the marked places and the marked finite group
+lifts normalize \(K\) and preserve its probability measure.
+The Gram operator is an entrywise limit on the finite-dimensional
+space \(V\), so it too commutes with \(e_0\). Thus its pairing with
+\(x\in W\) puts \(v\) in \(W\).
+
+Define \(S_i\) on \(W\) by
+\[
+ w_0\langle L_i x,L_i y\rangle=\langle x,S_i y\rangle.
+\]
+It is positive definite by the first-arrow injectivity.
+Since \(v\in W\), the adjunction now identifies
+\(v=S_i x/w_0\), and
+\[
+ d_{i,0}a_{i,0}j_i x=j_{i+1}S_i x/w_0.
+\]
 With \(b_{i,n}\) and \(k_{i,n}\) the scalars supplied by the
 weighted square and adjoint identities after \(n\) steps, those
 identities give
@@ -495,98 +601,28 @@ left in the original pairing are
  \qquad S_0\cdots S_{m-1}.
 \]
 
-Put \(R=\OO_E/(\mathcal M Q(\vartheta))\), where \(\mathcal M\)
-in an ideal denotes the product of its marked primes, and write
-\(w_n=|\mathrm{GL}_{r+nt}(R)|\). In the first arrow the finite
-datum is one residue matrix, the standard inclusion. Its
-matrix coefficient gives mass \(|R|^{-r(r+t)}/w_0\) at the
-places of the modulus. Indeed, the same left inverse on
-the support requires each translating matrix there to be
-integral and to reduce to the identity. The additive mass
-is \(|R|^{-r(r+t)}\), and the congruence group has mass
-\(w_0^{-1}\). Thus \(w_0\langle a_{i,0}j_i x,a_{i,0}j_i y\rangle\)
-is the Petersson pairing of a Hecke operator against \(x,y\),
-with scalar \(C_i\) independent of \(\vartheta\).
-For the real scalar, use the doubling calculation of
-Section~\ref{sec:comparison-rallis} with the joint harmonic
-of the first arrow in row \(i\) and the opposite signs
-transported by \(j_i\). The receiver now has rank \(r+t\)
-and can be noncompact. The convergent Siegel--Weil formula
-applies since \(r+t>2r\), and the support test still excludes
-nongraph terms at a marked split place. The real integral
-depends only on the two signatures and the lowest types.
-It is positive by the compact averaging and Cartan
-calculation there, which uses the signature matrix of
-the receiver in the lowering equation. To justify the
-doubling integral on this receiver, use the doubled
-Schrödinger model. For a fixed finite source representative
-the support lies in a fixed fractional matrix lattice.
-Covering a real ball of radius \(R_0\) by cubes of diameter
-one bounds its lattice count by \(O((1+R_0)^{2fr(r+t)})\)
-times the count in the unit ball, by subtracting one
-lattice point in each nonempty cube. A positive Schwartz
-majorant of that unit ball has integrable receiver theta
-sum by \cite[\S51, Proposition~8]{WeilSiegel}. Applying
-this bound on dyadic shells makes the receiver integral
-bounded by a weighted Schwartz seminorm of the source
-translate. Its polynomial growth is absorbed by the rapid
-decrease of the two source forms. This permits the same
-interchanges of integrals as in the definite calculation.
-
-For the auxiliary lift at \(j=i+1\), the normalization in
-Lemma~\ref{lem:comparison-rallis-injective} gives the scalar
-\(A_{i+1}\delta_{\vartheta^{i+1}}\) in front of the same
-operator. At the finite places the two receiver ranks are
-\(r+t\), the splitting character on that rank in both cases
-is \(\mu^0_{i+1}\vartheta^{i+1}\upsilon_1^{(r+t)/2}\), and the
-support and the denominator \(|R|^{r(r+t)}\) are the same.
-The sign change on the source conjugates its finite
-identification by the fixed norm-minus-one unit. It
-preserves the vacuum coefficient and the chosen principal
-space. Let \(K\) be the prescribed principal level
-and \(\gamma\) a translating representative. Put
-\(H=K\cap\gamma K\gamma^{-1}\). The compression of the
-translation to \(K\)-fixed forms is
-\[
-  \frac{1}{[K:H]}\sum_{k\in K/H} R(k\gamma k^{-1}).
-\]
-The expression gives the same operators on the \(K\)-fixed
-vectors for any choice of representatives and preserves that
-subspace. In its matrix coefficient between two \(K\)-fixed
-vectors every term is the original coefficient of \(R(\gamma)\).
-This realizes each summand as a common finite convolution,
-since \(\gamma\) is supported away from the selected places.
-The simultaneous images of these convolutions lie in one
-linear subspace of the product of the two endomorphism spaces.
-It is closed because both spaces are finite-dimensional.
-The subspace can be taken to consist of the simultaneous
-images on the two good spaces, since every translate in
-the sum is supported away from the marked places and
-commutes with the good projector. The trace comparison
-in Section~\ref{sec:principal-traces} gives the same trace
-there for a common convolution and each of its powers.
-Newton's identities in dimension \(D\) give the same
-determinant. Closure in the product of endomorphism
-spaces and the convergence of the matrix coefficients
-give this assertion also for the common norm operator.
-The first-arrow Gram preserves the principal level.
-Extend any principal-level residue change of basis by
-the identity on the complementary coordinates of the
-receiver. The inclusion datum then transforms by its
-unitary determinant character, which cancels between
-the two lifted vectors. Right translation preserves
-the Petersson product. The resulting invariance in
-the first variable proves preservation of the level
-by the Gram operator. The good summand is preserved
-since its projector acts through the marked places.
-Since \(S_i\) is \(C_i\) times its action on \(W\), it follows
-that
+Compare with Lemma~\ref{lem:comparison-rallis-injective} at \(j=i+1\).
+Both receivers have rank \(r+t\) and splitting character
+\(\mu^0_{i+1}\vartheta^{i+1}\upsilon_1^{(r+t)/2}\), with the same
+support and denominator \(|R|^{r(r+t)}\). The norm-minus-one
+identification on the source preserves the vacuum coefficient and
+principal level. After removing \(C_i\) and
+\(A_{i+1}\delta_{\vartheta^{i+1}}\), truncate the two Gram series on the
+same finite set of representatives \(\gamma\) and compress each
+translation as above. The groups, levels, and measures agree on the
+support. The two resulting convolutions and their powers have equal
+traces on the good spaces by Section~\ref{sec:principal-traces}.
+Newton's identities in dimension \(D\) give equal determinants.
+Pass to the entrywise limits and restore the scalars to obtain
 \[
  \det S_i=
  \left(\frac{C_i}{A_{i+1}\delta_{\vartheta^{i+1}}}\right)^D
  \lambda_{i+1}(\vartheta).
 \]
 
+On row \(0\), the factors \(w_q=\vol(K_q(\vartheta))^{-1}\) give
+the weighted composite the normalization of
+Section~\ref{sec:hermitian-spaces}.
 Write \(d_{\rm Weyl}\) for the dimension of the final Weyl
 representation and \(J_m\) for the final level. By
 Section~\ref{sec:hermitian-spaces}, the class-sum Gram form of
@@ -725,8 +761,7 @@ times \((d_\iota\overline{d_\iota})^s\). Removing that factor with
 \]
 The last inequality uses \(s\le4D/b^2\) and
 \(x_1^2b^2+x^{99}+4m^2t x^{999}\le b^3/4\) for large \(x\).
-In particular the index bound has been used once, for the two sides
-of a single Gram pairing.
+The two determinant bounds account for \(2\delta\).
 
 The square of this ratio times the family
 in \eqref{eq:chain-inverse-height} is \(1\). Its height is therefore
